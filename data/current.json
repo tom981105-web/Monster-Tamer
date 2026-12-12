@@ -605,7 +605,14 @@
   "initialAllocation": {
     "친화력": 5
   },
-  "images": {},
+  "images": {
+    "goguma": "assets/monsters/goguma.webp",
+    "gamja": "assets/monsters/gamja.webp",
+    "lumiel": "assets/monsters/lumiel.webp",
+    "archive": "assets/monsters/archive.webp",
+    "hephaestus": "assets/monsters/hephaestus.webp",
+    "serenia": "assets/monsters/serenia.webp"
+  },
   "history": [],
   "episodeDetail": {
     "startTime": "2026.12.12. 06:12 (현재 기록)",
