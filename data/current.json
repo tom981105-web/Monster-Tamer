@@ -583,6 +583,31 @@
       "id": "a17",
       "title": "안식처에서 3시간 휴식",
       "detail": "부화·연구·생산 병행"
+    },
+    {
+      "id": "w01",
+      "title": "현실 세계로 복귀할 방법 확인",
+      "detail": "현재 위치에서 안전한 출구·귀환 조건을 확인하고 가능한 경우 서울로 복귀. 미완료 사건은 안전하게 보류."
+    },
+    {
+      "id": "w02",
+      "title": "관리자들에게 영지 운영을 위임",
+      "detail": "이미 승인된 생산·연구·치료만 맡기고 개인 모험과 일상을 위한 시간을 확보. 유료 신규 사업·강제 계약 금지."
+    },
+    {
+      "id": "w03",
+      "title": "현실 복귀 후 헌터 협회 방문 예약",
+      "detail": "실제 복귀가 가능할 때만 이동. F급 등록 신분 유지, 신규 의뢰·정보·평가 일정 확인."
+    },
+    {
+      "id": "w04",
+      "title": "현실 복귀 후 자유시간 보내기",
+      "detail": "식사·휴식·산책·생활용품 구입 등 일상. 장소·구매는 상황에 따라 확인하며 무단 지출 금지."
+    },
+    {
+      "id": "w05",
+      "title": "현실에서 함께 모험할 헌터 찾기",
+      "detail": "복귀 후 공개 의뢰 및 자연스러운 만남을 조사. 인맥·호감도는 실제 만남에 따라 형성."
     }
   ],
   "pending": [],
@@ -611,7 +636,31 @@
     "lumiel": "assets/monsters/lumiel.webp",
     "archive": "assets/monsters/archive.webp",
     "hephaestus": "assets/monsters/hephaestus.webp",
-    "serenia": "assets/monsters/serenia.webp"
+    "serenia": "assets/monsters/serenia.webp",
+    "time-sanctuary": {
+      "path": "assets/facilities/time-sanctuary.webp",
+      "name": "시간의 성소 Lv.1"
+    },
+    "worldtree-garden": {
+      "path": "assets/facilities/worldtree-garden.webp",
+      "name": "세계수의 정원석 Lv.1"
+    },
+    "royal-hatchery": {
+      "path": "assets/facilities/royal-hatchery.webp",
+      "name": "고대 용왕실 부화시설 Lv.1"
+    },
+    "crystal-mine": {
+      "path": "assets/facilities/crystal-mine.webp",
+      "name": "고대 마력석 광산"
+    },
+    "royal-smelter": {
+      "path": "assets/facilities/royal-smelter.webp",
+      "name": "고대 왕실 제련소"
+    },
+    "mana-heart": {
+      "path": "assets/facilities/mana-heart.webp",
+      "name": "태초의 마력심장"
+    }
   },
   "history": [],
   "episodeDetail": {
@@ -872,5 +921,62 @@
         "text": "모르가스를 구할 방법과 왕국의 마지막 인장이 하나의 길로 이어지고 있다. 안식처에서는 새로운 용들의 부화를 기다리고, 관리자들은 필요한 연구를 이어간다. 이제 다음 명령을 결정할 차례다."
       }
     ]
+  },
+  "facilityCatalog": [
+    {
+      "id": "time-sanctuary",
+      "name": "시간의 성소 Lv.1",
+      "category": "영지 시설",
+      "detail": "시간 5배 · 내부 24시간당 최하급석 1개",
+      "status": "운영 중"
+    },
+    {
+      "id": "worldtree-garden",
+      "name": "세계수의 정원석 Lv.1",
+      "category": "영지 시설",
+      "detail": "세계수 지팡이 외부시간당 100 EXP",
+      "status": "운영 중"
+    },
+    {
+      "id": "royal-hatchery",
+      "name": "고대 용왕실 부화시설 Lv.1",
+      "category": "영지 시설",
+      "detail": "알 12개 수용 · 현재 총 30배 부화 가속",
+      "status": "운영 중"
+    },
+    {
+      "id": "crystal-mine",
+      "name": "고대 마력석 광산",
+      "category": "왕국 시설",
+      "detail": "마력석 362.25개/일 · 시간 가속 미적용",
+      "status": "자동 채굴 중"
+    },
+    {
+      "id": "royal-smelter",
+      "name": "고대 왕실 제련소",
+      "category": "왕국 시설",
+      "detail": "고대 합금 30개/일 · 현재 제련 설비",
+      "status": "자동 제련 중"
+    },
+    {
+      "id": "mana-heart",
+      "name": "태초의 마력심장",
+      "category": "왕국 시설",
+      "detail": "1000 MP/h 생성 · 광산 유지 350 MP/h",
+      "status": "가동 중 · 통합망 미연결"
+    }
+  ],
+  "world": {
+    "realm": "tower",
+    "realLocation": null,
+    "registeredRank": "F",
+    "publicIdentity": "F급 몬스터 조련사",
+    "secrecy": "왕국·실제 능력·고위 몬스터 비공개",
+    "contacts": [],
+    "reputation": null,
+    "hunterMissions": [],
+    "dailyLog": [],
+    "lastReturn": null,
+    "notes": "EP.21 기준 현실 세계의 세부 인맥·활동 이력은 미확정. 복귀·탑 재진입 조건과 장소는 GM이 기존 설정에 맞춰 확인하며 새 사건은 사용자 선택 이후만 발생."
   }
 }
