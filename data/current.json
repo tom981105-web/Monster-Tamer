@@ -237,15 +237,18 @@
       "level": 3,
       "exp": 232,
       "expMax": 1500,
-      "detail": "공격+12, 친화력+10, 지능+5, 최대MP+30(이미 반영), 계약×1.25, 회복+40%, 계약몬스터 HP+20%."
+      "detail": "공격+12, 친화력+10, 지능+5, 최대MP+30(이미 반영), 계약×1.25, 회복+40%, 계약몬스터 HP+20%.",
+      "id": "worldtree-staff"
     },
     {
       "name": "크로노스의 모래시계",
-      "detail": "시간의 성소 연결, 5배 가속, 유지비-50%."
+      "detail": "시간의 성소 연결, 5배 가속, 유지비-50%.",
+      "id": "chronos-hourglass"
     },
     {
       "name": "초보 방호복",
-      "detail": "방어+5"
+      "detail": "방어+5",
+      "id": "starter-armor"
     }
   ],
   "territory": {
@@ -660,6 +663,86 @@
     "mana-heart": {
       "path": "assets/facilities/mana-heart.webp",
       "name": "태초의 마력심장"
+    },
+    "morgas": {
+      "path": "assets/monsters/morgas.webp",
+      "name": "모르가스"
+    },
+    "arcadion": {
+      "path": "assets/monsters/arcadion.webp",
+      "name": "아르카디온"
+    },
+    "flame": {
+      "path": "assets/dragons/flame.webp",
+      "name": "화염룡"
+    },
+    "ice": {
+      "path": "assets/dragons/ice.webp",
+      "name": "빙결룡"
+    },
+    "earth": {
+      "path": "assets/dragons/earth.webp",
+      "name": "대지룡"
+    },
+    "lightning": {
+      "path": "assets/eggs/lightning.webp",
+      "name": "뇌전룡의 알"
+    },
+    "life": {
+      "path": "assets/eggs/life.webp",
+      "name": "생명룡의 알"
+    },
+    "space": {
+      "path": "assets/eggs/space.webp",
+      "name": "공간룡의 알"
+    },
+    "royal": {
+      "path": "assets/eggs/royal.webp",
+      "name": "왕족 용의 알"
+    },
+    "worldtree-staff": {
+      "path": "assets/equipment/worldtree-staff.webp",
+      "name": "세계수의 어린 가지"
+    },
+    "chronos-hourglass": {
+      "path": "assets/equipment/chronos-hourglass.webp",
+      "name": "크로노스의 모래시계"
+    },
+    "starter-armor": {
+      "path": "assets/equipment/starter-armor.webp",
+      "name": "초보 방호복"
+    },
+    "central-plaza": {
+      "path": "assets/locations/central-plaza.webp",
+      "name": "중앙광장"
+    },
+    "royal-palace": {
+      "path": "assets/locations/royal-palace.webp",
+      "name": "왕궁"
+    },
+    "royal-library": {
+      "path": "assets/locations/royal-library.webp",
+      "name": "왕실 도서관"
+    },
+    "dragon-graveyard": {
+      "path": "assets/locations/dragon-graveyard.webp",
+      "name": "용족의 묘지"
+    },
+    "life-sanctuary": {
+      "path": "assets/locations/life-sanctuary.webp",
+      "name": "생명의 안식처"
+    },
+    "hunter-association": {
+      "path": "assets/locations/hunter-association.webp",
+      "name": "헌터 협회"
+    },
+    "seoul-street": {
+      "path": "assets/locations/seoul-street.webp",
+      "name": "현실 세계 · 서울 거리"
+    },
+    "hunter-home": {
+      "path": "assets/locations/hunter-home.webp",
+      "name": "헌터의 주거 공간 (예시)"
     }
   },
   "history": [],
@@ -978,5 +1061,55 @@
     "dailyLog": [],
     "lastReturn": null,
     "notes": "EP.21 기준 현실 세계의 세부 인맥·활동 이력은 미확정. 복귀·탑 재진입 조건과 장소는 GM이 기존 설정에 맞춰 확인하며 새 사건은 사용자 선택 이후만 발생."
-  }
+  },
+  "regionCatalog": [
+    {
+      "id": "central-plaza",
+      "name": "중앙광장",
+      "realm": "tower",
+      "status": "지역 일러스트"
+    },
+    {
+      "id": "royal-palace",
+      "name": "왕궁",
+      "realm": "tower",
+      "status": "지역 일러스트"
+    },
+    {
+      "id": "royal-library",
+      "name": "왕실 도서관",
+      "realm": "tower",
+      "status": "지역 일러스트"
+    },
+    {
+      "id": "dragon-graveyard",
+      "name": "용족의 묘지",
+      "realm": "tower",
+      "status": "지역 일러스트"
+    },
+    {
+      "id": "life-sanctuary",
+      "name": "생명의 안식처",
+      "realm": "tower",
+      "status": "지역 일러스트"
+    },
+    {
+      "id": "hunter-association",
+      "name": "헌터 협회",
+      "realm": "real",
+      "status": "지역 일러스트"
+    },
+    {
+      "id": "seoul-street",
+      "name": "현실 세계 · 서울 거리",
+      "realm": "real",
+      "status": "지역 일러스트"
+    },
+    {
+      "id": "hunter-home",
+      "name": "헌터의 주거 공간 (예시)",
+      "realm": "real",
+      "status": "참고 이미지 · 주거 미확정"
+    }
+  ]
 }

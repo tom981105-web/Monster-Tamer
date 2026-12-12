@@ -31,3 +31,5 @@
 - 신규 세계 관련 choices에는 고유 ID 및 realm:'real' 또는 'world'를 사용하여 현실/탑 메뉴에도 표시. w01~w05는 EP21에서 제공하는 미실행 선택지이며 초기 14개 선택은 그대로 유지한다.
 - facilityCatalog는 실제 가동 중 시설의 id/name/category/detail/status 배열. 건설 대기 시설을 운영 완료로 표시하지 않는다. 현재 3개 영지 시설 외 왕국 광산·제련소·마력심장 이미지를 제공하며 향후 건설 완료, 승급 시 정확한 시설 이미지와 상태를 갱신한다.
 - 이미지 실제 등록 절차: 생성 PNG를 로컬에서 WebP로 변환, base64를 120자 줄로 감싼 텍스트 전송 파일을 만들고 대화 첨부로 표면화한 뒤 Files에서 전체 내용을 이어 읽는다. GitHub create_blob(base64) → create_tree(현재 main tree 기반) → create_commit → update_ref(현재 main SHA 비교, force:false)로 실제 파일과 데이터 경로를 한 번에 커밋한다. 원본 미확보 시 경로를 거짓 등록하지 않는다. 기존 이미지 파일은 진화 이력 보존.
+
+- V2.3: 지역 도감 regionCatalog와 장비 id, images의 {path,name} 매핑 유지. 지역 이미지가 있어도 방문/소유/진행이 확정된 것은 아니다. 알 이미지(assets/eggs/)는 해당 용족이 실제 부화했을 때 새 모습으로 교체하고 기존 알 파일은 보존한다. 실제 거주지와 인맥은 사용자 선택 이전 임의 확정하지 않는다.
