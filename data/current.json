@@ -701,48 +701,70 @@
       "name": "왕족 용의 알"
     },
     "worldtree-staff": {
-      "path": "assets/equipment/worldtree-staff.webp",
-      "name": "세계수의 어린 가지"
+      "path": "assets/equipment/worldtree-staff-hd.webp",
+      "name": "세계수의 어린 가지",
+      "width": 1024,
+      "height": 1024
     },
     "chronos-hourglass": {
-      "path": "assets/equipment/chronos-hourglass.webp",
-      "name": "크로노스의 모래시계"
+      "path": "assets/equipment/chronos-hourglass-hd.webp",
+      "name": "크로노스의 모래시계",
+      "width": 1024,
+      "height": 1024
     },
     "starter-armor": {
-      "path": "assets/equipment/starter-armor.webp",
-      "name": "초보 방호복"
+      "path": "assets/equipment/starter-armor-hd.webp",
+      "name": "초보 방호복",
+      "width": 1024,
+      "height": 1024
     },
     "central-plaza": {
-      "path": "assets/locations/central-plaza.webp",
-      "name": "중앙광장"
+      "path": "assets/locations/central-plaza-hd.webp",
+      "name": "중앙광장",
+      "width": 1024,
+      "height": 1024
     },
     "royal-palace": {
-      "path": "assets/locations/royal-palace.webp",
-      "name": "왕궁"
+      "path": "assets/locations/royal-palace-hd.webp",
+      "name": "왕궁",
+      "width": 1024,
+      "height": 1024
     },
     "royal-library": {
-      "path": "assets/locations/royal-library.webp",
-      "name": "왕실 도서관"
+      "path": "assets/locations/royal-library-hd.webp",
+      "name": "왕실 도서관",
+      "width": 1024,
+      "height": 1024
     },
     "dragon-graveyard": {
-      "path": "assets/locations/dragon-graveyard.webp",
-      "name": "용족의 묘지"
+      "path": "assets/locations/dragon-graveyard-hd.webp",
+      "name": "용족의 묘지",
+      "width": 1024,
+      "height": 1024
     },
     "life-sanctuary": {
-      "path": "assets/locations/life-sanctuary.webp",
-      "name": "생명의 안식처"
+      "path": "assets/locations/life-sanctuary-hd.webp",
+      "name": "생명의 안식처",
+      "width": 1024,
+      "height": 1024
     },
     "hunter-association": {
-      "path": "assets/locations/hunter-association.webp",
-      "name": "헌터 협회"
+      "path": "assets/locations/hunter-association-hd.webp",
+      "name": "헌터 협회",
+      "width": 1024,
+      "height": 1024
     },
     "seoul-street": {
-      "path": "assets/locations/seoul-street.webp",
-      "name": "현실 세계 · 서울 거리"
+      "path": "assets/locations/seoul-street-hd.webp",
+      "name": "현실 세계 · 서울 거리",
+      "width": 1024,
+      "height": 1024
     },
     "hunter-home": {
-      "path": "assets/locations/hunter-home.webp",
-      "name": "헌터의 주거 공간 (예시)"
+      "path": "assets/locations/hunter-home-hd.webp",
+      "name": "헌터의 주거 공간 (예시)",
+      "width": 1024,
+      "height": 1024
     }
   },
   "history": [],
