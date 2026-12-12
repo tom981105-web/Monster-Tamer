@@ -21,8 +21,8 @@ function bar(value,max=100,cls=''){const pct=Math.max(0,Math.min(100,Number(valu
 function metric(label,value){return '<div class="tile"><span class="muted">'+esc(label)+'</span><strong>'+esc(value)+'</strong></div>'}
 function pair(label,value){return '<div class="row listline"><span class="muted">'+esc(label)+'</span><span>'+esc(value)+'</span></div>'}
 function meter(label,v,m,cls){return '<div class="row tiny"><span>'+esc(label)+'</span><span>'+num(v)+' / '+num(m)+'</span></div>'+bar(v,m,cls)}
-function safeImage(id,obj){const raw=(state.images||{})[id]||obj?.image||(obj?.name?(state.images||{})[obj.name]:null);const path=typeof raw==='string'?raw:raw?.path;if(typeof path!=='string'||!/^assets\/[A-Za-z0-9_./-]+\.(png|webp|jpg|jpeg|gif|svg)$/i.test(path)||path.includes('..'))return '';return path}
-function portrait(obj){const path=safeImage(obj.id,obj);return '<div class="portrait">'+(path?'<img src="'+esc(path)+'" alt="'+esc(obj.name)+'" data-image="'+esc(path)+'">':'<span aria-label="일러스트 미등록">◇</span>')+'</div>'}
+function safeImage(id,obj,source=state){const raw=(source.images||{})[id]||obj?.image||(obj?.name?(source.images||{})[obj.name]:null);const path=typeof raw==='string'?raw:raw?.path;if(typeof path!=='string'||!/^assets\/[A-Za-z0-9_./-]+\.(png|webp|jpg|jpeg|gif|svg)$/i.test(path)||path.includes('..'))return '';return path}
+function portrait(obj,source=state){const path=safeImage(obj.id,obj,source);return '<div class="portrait">'+(path?'<img src="'+esc(path)+'" alt="'+esc(obj.name)+'" data-image="'+esc(path)+'">':'<span aria-label="일러스트 미등록">◇</span>')+'</div>'}
 function card(title,body){return '<section class="card"><h2>'+esc(title)+'</h2>'+body+'</section>'}
 function setSync(s,error=false){$('sync').textContent=s;$('sync').className=error?'red tiny':'green tiny'}
 function validate(x){return x&&x.schema===2&&typeof x.campaign==='string'&&Number.isInteger(x.turn)&&x.player&&x.player.stats&&Array.isArray(x.choices)&&x.choices.every(a=>typeof a.id==='string'&&typeof a.title==='string')&&Array.isArray(x.story)&&x.territory}
@@ -33,12 +33,12 @@ function summary(){const p=state.player;return '<div class="section">MONSTER TAM
 function findMonster(id,s=state){return [...(s.monsters||[]),...(s.candidates||[]),...(s.hatchery||[])].find(x=>x.id===id)}
 function sceneBlocks(blocks,s=state){return (blocks||[]).map(b=>{
 if(!b||typeof b!=='object')return '<p class="scene-copy">'+esc(b)+'</p>';
-if(b.type==='dialogue'){let m=findMonster(b.speakerId,s);return '<div class="dialogue">'+(m?portrait(m):'')+'<div><b>'+esc(b.speaker||m?.name||'')+'</b><p>“'+esc(b.text)+'”</p></div></div>'}
+if(b.type==='dialogue'){let m=findMonster(b.speakerId,s);return '<div class="dialogue">'+(m?portrait(m,s):'')+'<div><b>'+esc(b.speaker||m?.name||'')+'</b><p>“'+esc(b.text)+'”</p></div></div>'}
 if(b.type==='notice')return '<div class="notice scene-note"><b class="gold">'+esc(b.title)+'</b><div>'+esc(b.text)+'</div></div>';
 if(b.type==='metrics')return '<div class="grid">'+(b.items||[]).map(i=>metric(i.label,i.value)).join('')+'</div>';
 if(b.type==='table')return '<div class="table-wrap"><table class="scene-table"><thead><tr>'+(b.headers||[]).map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+(b.rows||[]).map(r=>'<tr>'+r.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-if(b.type==='image'){let id=b.imageId;return '<div class="scene-art">'+portrait({id,name:b.caption||id})+'<p class="muted">'+esc(b.caption)+'</p></div>'}
-if(b.type==='monster'){let m=findMonster(b.id,s);if(!m)return '';return '<div class="mini-monster">'+portrait(m)+'<div><h3>'+esc(m.name)+' · Lv.'+esc(m.level)+'</h3><div class="purple tiny">'+esc(m.species||'')+' · '+esc(m.rarity||'')+' · '+esc(m.rank||'')+'</div>'+(m.hpMax?meter('HP',m.hp,m.hpMax,'hp'):'')+(m.mpMax?meter('MP',m.mp,m.mpMax,'mp'):'')+(m.affinity!=null?meter('친밀도',m.affinity,100):'')+(m.urge!=null?meter('포식 충동',m.urge,100):'')+'<div class="muted">'+esc(m.detail||'')+'</div></div></div>'}
+if(b.type==='image'){let id=b.imageId;return '<div class="scene-art">'+portrait({id,name:b.caption||id},s)+'<p class="muted">'+esc(b.caption)+'</p></div>'}
+if(b.type==='monster'){let m=findMonster(b.id,s);if(!m)return '';return '<div class="mini-monster">'+portrait(m,s)+'<div><h3>'+esc(m.name)+' · Lv.'+esc(m.level)+'</h3><div class="purple tiny">'+esc(m.species||'')+' · '+esc(m.rarity||'')+' · '+esc(m.rank||'')+'</div>'+(m.hpMax?meter('HP',m.hp,m.hpMax,'hp'):'')+(m.mpMax?meter('MP',m.mp,m.mpMax,'mp'):'')+(m.affinity!=null?meter('친밀도',m.affinity,100):'')+(m.urge!=null?meter('포식 충동',m.urge,100):'')+'<div class="muted">'+esc(m.detail||'')+'</div></div></div>'}
 return '<p class="scene-copy">'+esc(b.text||'')+'</p>'}).join('')}
 function episodeView(s){let e=s.episodeDetail;if(!e||!Array.isArray(e.sections))return card('EP.'+s.turn+' — '+s.title,'<div class="muted">'+esc(s.location)+' · '+esc(s.time)+'</div><div style="margin-top:15px">'+s.story.map(t=>'<p class="scene-copy">'+esc(t)+'</p>').join('')+'</div>');
 let results=(e.results||[]).map(r=>{let cls=/대기|예약|예정|보류/.test(r.status)?'wait':/실패|중단/.test(r.status)?'fail':'';return '<div class="result-tile"><b>'+esc(r.title)+'</b><div class="result-status '+cls+'">'+esc(r.status)+'</div><div class="muted">'+esc(r.detail||'')+'</div></div>'}).join('');
