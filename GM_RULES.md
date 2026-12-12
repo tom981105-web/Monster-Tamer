@@ -19,3 +19,5 @@
 - current.json의 story는 기존 호환을 유지하며 장면 서술의 완전한 텍스트 배열을 기록한다. 별도로 episodeDetail={startTime,endTime,results:[{title,status,detail}],sections:[{title,blocks:[{type:"text",text},{type:"dialogue",speaker,speakerId,text},{type:"notice",title,text},{type:"table",headers:[...],rows:[[...]]},{type:"image",imageId,caption},{type:"metrics",items:[{label,value}]},{type:"monster",id}]}],closing:[{type:"text",text},{type:"dialogue",speaker,speakerId,text}]} 형식을 매 턴 반드시 생성한다. 섹션 수는 사건에 따라 결정하고, 표나 수치 카드는 필요한 곳에 배치한다. 수치·연구 결과·자동화 조건은 정본과 일치해야 한다. 이전 턴 history에 episodeDetail 및 당시 images 스냅샷을 함께 보존한다. 근거 없는 성공, 완료, 강제 계약 금지. 스토리에서 사용한 대사는 채팅에 반복하지 않는다.
 - 초상/시설/장비/지역/신규 사건 이미지는 실제 생성된 파일을 GitHub assets에 커밋하고 images[id]에 경로를 기록. 생성된 원본을 등록할 수 없으면 명확하게 미등록 표시. 기존 일러스트는 유지하고 진화/부화 시 신규 파일과 새 경로로 바꾸며 이전 파일 보존. 신규 시설, 지역, 장비의 경우 객체 id 또는 이름과 images 키를 일치시킨다. 사용자가 별도 다운로드·업로드 없이 확인할 수 있게 한다. 이미지 실패는 게임 진행과 구분하여 짧게 보고. 일반 턴에서는 이미지가 불필요한 경우 기존 일러스트 유지.
 - 정상 처리 후 채팅은 한 줄로 완료만 보고. 웹에서 풍부한 전체 결과를 제공한다.
+
+- history의 과거 장면에서 과거 초상화와 능력치를 재현할 수 있도록 당시 monsters/candidates/hatchery 및 images를 episodeDetail과 함께 스냅샷으로 보존한다.
