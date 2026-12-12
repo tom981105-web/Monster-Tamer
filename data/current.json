@@ -1,23 +1,23 @@
 {
   "schema": 2,
   "campaign": "SAVE021",
-  "turn": 24,
-  "time": "2026-12-12 07:28",
-  "title": "초록빛 웃음과 봉인 너머의 약속",
-  "location": "용족 묘지 · 모르가스 봉인 외부",
+  "turn": 25,
+  "time": "2026-12-12 08:38",
+  "title": "별빛의 탄생, 다시 만난 서울",
+  "location": "현실 세계 · 서울 헌터 협회",
   "story": [
-    "06:54~07:04, 영혼의 제단 외곽을 조사하여 정화 마력 유입구와 잔류 마력 응축부를 확인했다. 중심부와 봉인은 가동하지 않았다.",
-    "안식처에서 생명룡과 처음 교감하고 어린 용들과 놀았다. 생명룡의 친밀도45, 뇌전룡53. 주민의 자발적인 성장 체계 연구도 완료됐다.",
-    "계약 슬롯 7→9 자동 확장을 승인했다. 비용650G와 중급석3, 안전한 장소에서 의식10분이 필요하다. 지금은 추출기 우선으로 대기한다.",
-    "모르가스에게 조사 결과를 설명했다. 친밀도92, 포식 충동48%. 07:28, 자동 판매로 확보한 자금으로 추출기 착공. 07:58 완공 예정이며 공급은 아직 0MP다."
+    "07:28~07:58, 관리자에게 업무를 위임했다. 07:32 공간룡이 부화했고 07:58 추출기가 완공되어 안전한 외곽 정화 경로 공급이 시작됐다.",
+    "영혼 정화 결정 시험 비용과 조건을 조사하고 아르카디온에게 복구 연구를 설명했다. 실제 결정 제작과 용왕의 동력 분리는 아직 하지 않았다.",
+    "고구마와 감자의 현실 위장 방법을 조사했다. 실제 위장 시험은 별도 선택으로 남겨 두고, 동료들은 안식처에서 기다리기로 했다.",
+    "개인 던전 열쇠의 안전 귀환 기능으로 08:28 서울에 복귀했다. 08:38 헌터 협회에 도착해 F급 의뢰를 확인했다. 의뢰 수락 및 등급 변경은 아직 없다."
   ],
   "events": [
-    "외곽 정화·응축 회로 조사 완료 · 중심부 미가동",
-    "생명룡 첫 교감 · 고화질 초상화 등록",
-    "계약 슬롯 7→9 자동 확장 승인 · 비용 미지급",
-    "모르가스 친밀도92 · 충동48%",
-    "시간의 성소 유지비 납부 · 5배 유지",
-    "태초 마력 추출 장치 07:28 착공 · 07:58 예정"
+    "공간룡 Lv.1 부화 · 주민6마리",
+    "태초 마력 추출기 완공 · 최초 정화 공급333.33MP",
+    "영혼 정화 결정 시험 조건 공개 · 제작 미승인",
+    "아르카디온 친밀도75→83",
+    "고구마 Lv.9",
+    "현실 귀환 경로 확인 · 서울 헌터 협회 방문"
   ],
   "player": {
     "name": "조련사",
@@ -26,9 +26,9 @@
     "hpMax": 250,
     "mp": 260,
     "mpMax": 260,
-    "exp": 502,
+    "exp": 718,
     "expMax": 1450,
-    "gold": 3.2,
+    "gold": 86.5,
     "cash": 100000,
     "points": 0,
     "stats": {
@@ -51,11 +51,11 @@
       "id": "goguma",
       "name": "고구마",
       "species": "태초의 흑룡",
-      "level": 8,
+      "level": 9,
       "rarity": "초월급",
       "rank": "E",
-      "exp": 895,
-      "expMax": 900,
+      "exp": 60,
+      "expMax": 1000,
       "affinity": 100,
       "loyalty": 100,
       "role": "동반자",
@@ -159,7 +159,7 @@
       "rank": "D",
       "hp": 1584,
       "hpMax": 1584,
-      "mp": 1860,
+      "mp": 1820,
       "mpMax": 1980,
       "affinity": 100,
       "loyalty": 100,
@@ -186,9 +186,9 @@
       "mp": 1200,
       "mpMax": 24000,
       "affinity": 92,
-      "urge": 48,
+      "urge": 40,
       "role": "정화 치료 중 · 자동 계약 예약",
-      "detail": "신뢰92/100 · 충동48%. 정화 회로 외곽 조사 및 안전한 공급 경로 확인. 추출기 공사 시작. 최초 3000MP 공급 후 충동10% 이하·자발적 동의·빈 슬롯 확인. 인장 미양도.",
+      "detail": "안전한 외곽 경로 공급 시작 · 최초 정화333.33/3000MP · 친밀도92 · 충동40%. 공급 완료·충동≤10·자발적 동의·빈 슬롯 확인 후 계약. 인장 미양도.",
       "skills": [
         "영혼 포식7",
         "저주 조작6",
@@ -208,7 +208,7 @@
           "영혼의 성소 구축 및 영혼 정화 결정 1개"
         ],
         "status": "조건 조사 완료 · 진화 미승인",
-        "note": "영혼 정화 결정: 최초 정화를 거친 후 정화 잔류 마력을 외곽 응축 회로에 모아 제작 가능성 확인. 실제 생산 시험 및 소모 조건 미승인."
+        "note": "최초 정화 후 발생한 안전한 잔류 정화 마력 600MP 및 중급 마력석1개를 외곽 응축부에서 20분간 시험 응축. 정화 완료·세레니아 안전 검증 및 별도 시험 승인 필요. 제작 미승인."
       },
       "memories": [
         "왕국이 무너진 뒤 혼자 봉인을 지키며 오랜 시간 굶주림을 견뎠다.",
@@ -224,9 +224,9 @@
       "level": 85,
       "rarity": "신화급",
       "rank": "S",
-      "affinity": 75,
+      "affinity": 83,
       "role": "석화 상태 · 계약/임명 예약",
-      "detail": "왕국 소유권, 대체 동력, 석화 해제 및 신체 복구, 빈 계약 슬롯, 최종 자발적 동의 필요. 모르가스 계약 후에는 슬롯 확장 추가 필요."
+      "detail": "대체 경로와 신체 복구 설계 설명 완료. 왕국 소유권·관문·제어장치·안전 출력 검증 이후 정밀 진단 및 실제 복구. 빈 슬롯과 자발적 동의 필요."
     }
   ],
   "inventory": {
@@ -235,7 +235,7 @@
     "중급 마력석": 9,
     "상급 마력석": 4,
     "최상급 마력석": 1,
-    "고대 합금": 11,
+    "고대 합금": 13,
     "골렘 수리 부품": 2,
     "고대 용의 정수": 1,
     "시간의 결정": 2,
@@ -257,7 +257,7 @@
     {
       "name": "세계수의 어린 가지",
       "level": 3,
-      "exp": 397.0666666667,
+      "exp": 535.3333333334,
       "expMax": 1500,
       "detail": "공격+12, 친화력+10, 지능+5, 최대MP+30(이미 반영), 계약×1.25, 회복+40%, 계약몬스터 HP+20%.",
       "id": "worldtree-staff"
@@ -292,7 +292,7 @@
       "stored": null,
       "generate": 1000,
       "maintenance": 350,
-      "netChangeSinceLastTurn": 260
+      "netChangeSinceLastTurn": 425
     },
     "facilities": [
       "시간의 성소 Lv.1",
@@ -302,14 +302,6 @@
     "nextTimeSanctuaryUpkeep": "2026-12-12 12:12"
   },
   "buildings": [
-    {
-      "id": "primordial-extractor",
-      "name": "태초 마력 추출 장치",
-      "cost": 180,
-      "detail": "합금5 · 중급석2 · 최대500 MP/h · 독립 가동. 설계 완료.",
-      "status": "07:28 착공 · 07:58 완료 예정 · 비용 지급 완료",
-      "paid": true
-    },
     {
       "name": "태초의 채굴소",
       "cost": 383,
@@ -409,12 +401,14 @@
     {
       "manager": "아르키브",
       "name": "용족 전용 영지 확장",
-      "status": "07:06 시작 · 07:36 예정"
+      "status": "완료 · 07:36",
+      "result": "1000㎡ 확장 이후 전용 생활 공간 설계 가능. 실제 공사 및 비용은 별도 확인."
     },
     {
       "manager": "아르키브",
       "name": "세계수 육성술 Lv.2",
-      "status": "07:20 시작 · 07:50 예정"
+      "status": "완료 · 07:50",
+      "result": "재료 육성 효율 추가 개선 연구 완료. 적용 수치 및 재료별 효과는 추가 검증 전까지 기존 효율 유지."
     },
     {
       "manager": "아르키브",
@@ -449,6 +443,24 @@
       "name": "계약 슬롯 추가 확장 조건 조사",
       "status": "완료 · 확장 승인 07:20",
       "result": "7→9 슬롯, 650G 및 중급석3, 안전한 장소 의식10분. 승인 완료 · 실제 확장 미시행."
+    },
+    {
+      "manager": "아르키브",
+      "name": "영혼 정화 결정 시험 조건 정밀 조사",
+      "status": "완료 · 08:06",
+      "result": "최초 정화 후 발생한 안전한 잔류 정화 마력 600MP 및 중급 마력석1개를 외곽 응축부에서 20분간 시험 응축. 정화 완료·세레니아 안전 검증 및 별도 시험 승인 필요. 제작 미승인."
+    },
+    {
+      "manager": "아르키브",
+      "name": "공간룡 잠재력 조사",
+      "status": "07:36 시작 · 진행 중",
+      "result": "신생 휴식 우선, 비침습 관찰만."
+    },
+    {
+      "manager": "아르키브",
+      "name": "차원 연결 비용 절감",
+      "status": "07:50 시작 · 진행 중",
+      "result": "무료 설계 검토. 실제 비용 변경 미확정."
     }
   ],
   "hatchery": [
@@ -461,10 +473,10 @@
       "hatched": true,
       "rarity": "영웅급",
       "health": 100,
-      "level": 3,
-      "exp": 141,
-      "status": "Lv.3 · 기초 수련과 놀이·휴식 병행",
-      "expMax": 300
+      "level": 4,
+      "exp": 201,
+      "status": "Lv.4 · 자발적 수련 40분 및 휴식30분 · 건강100%",
+      "expMax": 400
     },
     {
       "id": "ice",
@@ -475,10 +487,10 @@
       "hatched": true,
       "rarity": "영웅급",
       "health": 100,
-      "level": 3,
-      "exp": 141,
-      "status": "Lv.3 · 기초 수련과 놀이·휴식 병행",
-      "expMax": 300
+      "level": 4,
+      "exp": 201,
+      "status": "Lv.4 · 자발적 수련 40분 및 휴식30분 · 건강100%",
+      "expMax": 400
     },
     {
       "id": "earth",
@@ -489,10 +501,10 @@
       "hatched": true,
       "rarity": "영웅급",
       "health": 100,
-      "level": 3,
-      "exp": 141,
-      "status": "Lv.3 · 기초 수련과 놀이·휴식 병행",
-      "expMax": 300
+      "level": 4,
+      "exp": 201,
+      "status": "Lv.4 · 자발적 수련 40분 및 휴식30분 · 건강100%",
+      "expMax": 400
     },
     {
       "id": "lightning",
@@ -503,13 +515,13 @@
       "hatched": true,
       "rarity": "전설급",
       "health": 100,
-      "level": 2,
+      "level": 3,
       "rank": "F",
       "potential": "SS",
-      "exp": 116,
-      "status": "Lv.2 · 신생 휴식 종료 · 놀이 및 기초 수련 · 이름 미정",
+      "exp": 276,
+      "status": "Lv.3 · 자발적 수련 40분 및 휴식30분 · 건강100%",
       "affinity": 53,
-      "expMax": 200
+      "expMax": 300
     },
     {
       "id": "life",
@@ -520,30 +532,35 @@
       "hatched": true,
       "rarity": "전설급",
       "health": 100,
-      "level": 1,
+      "level": 3,
       "rank": "F",
       "potential": "SS",
-      "exp": 90,
-      "expMax": 100,
-      "status": "Lv.1 · 첫 교감 · 자발적 기초 수련 · 이름 미정",
+      "exp": 150,
+      "expMax": 300,
+      "status": "Lv.3 · 자발적 수련 40분 및 휴식30분 · 건강100%",
       "affinity": 45
     },
     {
       "id": "space",
       "name": "공간룡",
       "baseHours": 72,
-      "progress": 97,
+      "progress": 100,
       "eta": "07:32",
-      "hatched": false,
+      "hatched": true,
       "rarity": "신화급",
       "health": 100,
-      "level": null
+      "level": 1,
+      "rank": "F",
+      "potential": "SSS",
+      "exp": 0,
+      "expMax": 100,
+      "status": "07:32 부화 · 신생 휴식 · 이름 미정"
     },
     {
       "id": "royal",
       "name": "왕족 용",
       "baseHours": 120,
-      "progress": 58,
+      "progress": 88,
       "eta": "09:08",
       "hatched": false,
       "rarity": "신화 이상",
@@ -559,13 +576,13 @@
     },
     {
       "name": "포식자에게도 구원을",
-      "progress": 33.3,
-      "detail": "마력 공급·정화·계약"
+      "progress": 50,
+      "detail": "안전 공급 시작 · 최초 정화 및 계약 대기"
     },
     {
       "name": "용족의 마지막 희망",
-      "progress": 85.7,
-      "detail": "7개 구조 · 5마리 부화 · 2개 남음"
+      "progress": 92.9,
+      "detail": "7개 구조 · 6마리 부화 · 왕족 용 1개 남음"
     },
     {
       "name": "모든 마력의 근원",
@@ -593,9 +610,9 @@
     "용족 치료·부화·육성",
     "무료 자율 연구",
     "무료 생산시설 개선",
-    "태초 마력 추출 장치 우선 자동 건설(180G·합금5·중급2)",
+    "태초 마력 추출 장치 완공·안전 공급 가동(최대500MP/h)",
     "세레니아 모르가스 지속 치료(부화 관리 병행·안전 범위)",
-    "모르가스 최초 3000MP 정화·이후 120MP/h 공급 예약(추출기 및 안전 경로 필요)",
+    "모르가스 최초 3000MP 정화 공급 가동(500MP/h) · 완료 후120MP/h",
     "모르가스 조건부 자동 계약·영혼 및 심연 연구 생산 관리자 임명 예약",
     "아르카디온 조건부 자동 계약·왕국 총괄 수호자 임명 예약",
     "부화 용족 자발적 자동 수련(신생 개체 휴식 우선)",
@@ -604,73 +621,75 @@
   ],
   "choices": [
     {
-      "id": "a2401",
-      "title": "태초 광맥 직접 채굴",
-      "detail": "건설 및 계약 슬롯 확장 자금 확보"
+      "id": "w2501",
+      "title": "협회 F급 의뢰 상세 확인",
+      "detail": "외곽 정찰·조사 보조 조건, 보상 및 위험 확인",
+      "realm": "real"
     },
     {
-      "id": "a2402",
-      "title": "고구마와 감자 수련 및 놀이",
-      "detail": "고구마 Lv.9까지 5EXP · 진화 조건 유지"
+      "id": "w2502",
+      "title": "신규 헌터 합동 훈련 참가 조건 알아보기",
+      "detail": "동료 헌터와 자연스러운 만남 · 실제 수락 전 확인",
+      "realm": "real"
     },
     {
-      "id": "a2403",
-      "title": "생명룡과 뇌전룡 이름 지어주기",
-      "detail": "자유 행동에 원하는 이름 입력 · 주민 관계 형성"
+      "id": "w2503",
+      "title": "협회 주변에서 아침 식사하기",
+      "detail": "메뉴 및 가격 확인 · 선택 후 지출 정산",
+      "realm": "real"
     },
     {
-      "id": "a2404",
-      "title": "안식처에서 가족과 식사 및 휴식",
-      "detail": "즐거운 일상 · 지출 발생 시 정산"
+      "id": "w2504",
+      "title": "서울 거리 산책 및 생활용품 상점 방문",
+      "detail": "현실 생활·정보 수집 · 구매는 별도 선택",
+      "realm": "real"
     },
     {
-      "id": "a2405",
-      "title": "추출기 완공까지 관리자에게 업무 위임",
-      "detail": "30분 경과 · 안전한 공급 확인 · 돌발 상황 시 중단"
+      "id": "w2505",
+      "title": "헌터 등급 평가 절차 알아보기",
+      "detail": "공개 F급 유지 · 실제 재평가 미신청",
+      "realm": "real"
     },
     {
-      "id": "a2406",
-      "title": "영혼 정화 결정 시험 조건 정밀 조사",
-      "detail": "잔류 마력 응축 비용·방법 조사 · 제작 미승인"
+      "id": "w2506",
+      "title": "현실 헌터와 대화 나누기",
+      "detail": "협회 로비에서 신규 동료와 친분 형성",
+      "realm": "real"
     },
     {
-      "id": "a2407",
-      "title": "아르카디온에게 연구 성과 전하기",
-      "detail": "동력 대체 및 신체 복구 계획 공유"
+      "id": "w2507",
+      "title": "현실에서 고구마·감자와 원격 교감",
+      "detail": "안식처 소식 및 일상 대화",
+      "realm": "real"
     },
     {
-      "id": "a2408",
-      "title": "공간룡 부화 기다리기",
-      "detail": "07:32 예정 · 안전한 보호 및 교류"
-    },
-    {
-      "id": "w2401",
-      "title": "현실 세계로 복귀할 방법 확인",
-      "detail": "개인 던전 열쇠 및 안전한 귀환 경로 조사 · 가능하면 현실 복귀",
+      "id": "w2508",
+      "title": "개인 던전으로 돌아가기",
+      "detail": "안전한 장소에서 열쇠 사용 · 왕국 재입장",
       "realm": "world"
     },
     {
-      "id": "w2402",
-      "title": "고구마와 감자의 현실 위장 방법 조사",
-      "detail": "공개 F급 신분 유지 · 고위 몬스터 은폐",
+      "id": "a2501",
+      "title": "관리자에게 승인 업무를 맡기기",
+      "detail": "1시간 경과 · 공급 진행 및 자동 생산 · 중대 돌발 시 중단",
       "realm": "world"
     },
     {
-      "id": "w2403",
-      "title": "현실 복귀 후 헌터 협회 방문",
-      "detail": "귀환 가능 시 의뢰·정보·등급 확인",
+      "id": "a2502",
+      "title": "고구마와 감자의 위장 기술 안전 시험",
+      "detail": "안식처에서 시험 · 실제 현실 소환은 별도 선택",
       "realm": "world"
     },
     {
-      "id": "w2404",
-      "title": "현실 복귀 후 맛있는 식사와 산책",
-      "detail": "일상과 휴식 · 무단 지출 금지",
+      "id": "a2503",
+      "title": "공간룡에게 인사하고 어린 용들과 놀기",
+      "detail": "왕국 복귀 후 교류 · 신생 휴식 우선",
       "realm": "world"
     },
     {
-      "id": "w2405",
-      "title": "현실에서 함께 모험할 헌터 찾기",
-      "detail": "실제 만남으로 새로운 인맥 형성",
+      "id": "a2504",
+      "title": "영혼 정화 결정 시험 조건부 승인 검토",
+      "detail": "최초 정화 완료 이후 · 잔류600MP·중급1·20분",
       "realm": "world"
     }
   ],
@@ -735,8 +754,10 @@
       "height": 1024
     },
     "space": {
-      "path": "assets/eggs/space.webp",
-      "name": "공간룡의 알"
+      "path": "assets/dragons/space-ep25.webp",
+      "name": "공간룡 Lv.1",
+      "width": 1024,
+      "height": 1024
     },
     "royal": {
       "path": "assets/eggs/royal.webp",
@@ -817,6 +838,12 @@
     "life": {
       "path": "assets/dragons/life-ep24-hd.webp",
       "name": "생명룡 Lv.1",
+      "width": 1024,
+      "height": 1024
+    },
+    "primordial-extractor": {
+      "path": "assets/facilities/primordial-extractor-ep25.webp",
+      "name": "태초 마력 추출 장치",
       "width": 1024,
       "height": 1024
     }
@@ -3107,286 +3134,1257 @@
           "level": null
         }
       ]
-    }
-  ],
-  "episodeDetail": {
-    "startTime": "2026.12.12. 06:54",
-    "endTime": "07:28",
-    "results": [
-      {
-        "title": "영혼의 제단 정화 회로 추가 조사",
-        "status": "완료",
-        "detail": "외곽 회로 확인 · 중심부 미가동"
-      },
-      {
-        "title": "생명룡과 교감하고 어린 용들과 놀기",
-        "status": "완료",
-        "detail": "생명룡 친밀도45 · 뇌전룡53 · 놀이와 휴식"
-      },
-      {
-        "title": "계약 슬롯 7→9 자동 확장 승인",
-        "status": "승인 완료",
-        "detail": "650G·중급석3 · 조건부 대기"
-      },
-      {
-        "title": "모르가스에게 제단 조사 결과 전하기",
-        "status": "완료",
-        "detail": "친밀도 +8 · 치료 포함 충동 -4%p"
-      }
-    ],
-    "sections": [
-      {
-        "title": "봉인을 건드리지 않고 찾은 길",
-        "blocks": [
+    },
+    {
+      "turn": 24,
+      "title": "초록빛 웃음과 봉인 너머의 약속",
+      "time": "2026-12-12 07:28",
+      "story": [
+        "06:54~07:04, 영혼의 제단 외곽을 조사하여 정화 마력 유입구와 잔류 마력 응축부를 확인했다. 중심부와 봉인은 가동하지 않았다.",
+        "안식처에서 생명룡과 처음 교감하고 어린 용들과 놀았다. 생명룡의 친밀도45, 뇌전룡53. 주민의 자발적인 성장 체계 연구도 완료됐다.",
+        "계약 슬롯 7→9 자동 확장을 승인했다. 비용650G와 중급석3, 안전한 장소에서 의식10분이 필요하다. 지금은 추출기 우선으로 대기한다.",
+        "모르가스에게 조사 결과를 설명했다. 친밀도92, 포식 충동48%. 07:28, 자동 판매로 확보한 자금으로 추출기 착공. 07:58 완공 예정이며 공급은 아직 0MP다."
+      ],
+      "events": [
+        "외곽 정화·응축 회로 조사 완료 · 중심부 미가동",
+        "생명룡 첫 교감 · 고화질 초상화 등록",
+        "계약 슬롯 7→9 자동 확장 승인 · 비용 미지급",
+        "모르가스 친밀도92 · 충동48%",
+        "시간의 성소 유지비 납부 · 5배 유지",
+        "태초 마력 추출 장치 07:28 착공 · 07:58 예정"
+      ],
+      "episodeDetail": {
+        "startTime": "2026.12.12. 06:54",
+        "endTime": "07:28",
+        "results": [
           {
-            "type": "image",
-            "imageId": "soul-altar",
-            "caption": "영혼의 제단 · 외곽 정화 회로"
+            "title": "영혼의 제단 정화 회로 추가 조사",
+            "status": "완료",
+            "detail": "외곽 회로 확인 · 중심부 미가동"
           },
           {
-            "type": "text",
-            "text": "06:54. 제단을 둘러싼 돌기둥 아래로 가느다란 빛이 흐르고 있었다. 아르키브가 보내 준 문양 해석을 따라 조련사는 바깥쪽 회로만 천천히 살폈다. 감자가 발을 멈추고 바닥의 작은 홈을 가리켰다."
+            "title": "생명룡과 교감하고 어린 용들과 놀기",
+            "status": "완료",
+            "detail": "생명룡 친밀도45 · 뇌전룡53 · 놀이와 휴식"
           },
           {
-            "type": "dialogue",
-            "speaker": "감자",
-            "speakerId": "gamja",
-            "text": "여기만 다른 냄새가 나. 안쪽은 건드리지 말고 이쪽을 봐!"
+            "title": "계약 슬롯 7→9 자동 확장 승인",
+            "status": "승인 완료",
+            "detail": "650G·중급석3 · 조건부 대기"
           },
           {
-            "type": "text",
-            "text": "정화된 마력이 흘러 나오는 홈과 봉인 회로가 별개라는 사실을 확인했다. 외곽에는 남은 정화 마력을 결정으로 응축하던 장치의 흔적이 있었다."
-          },
-          {
-            "type": "dialogue",
-            "speaker": "아르키브",
-            "speakerId": "archive",
-            "text": "정화 이후 남은 마력을 모을 수 있습니다. 아직 중심부를 움직일 이유는 없습니다. 안전한 공급부터 확보하겠습니다."
-          },
-          {
-            "type": "notice",
-            "title": "조사 결과",
-            "text": "외곽 유입 경로 및 응축부 확인. 중심부 미가동, 봉인 유지. 결정화 방법의 기초 연구 완료(07:06). 실제 채취·제작은 미실행."
+            "title": "모르가스에게 제단 조사 결과 전하기",
+            "status": "완료",
+            "detail": "친밀도 +8 · 치료 포함 충동 -4%p"
           }
-        ]
-      },
-      {
-        "title": "나뭇잎을 따라 걷는 작은 용",
-        "blocks": [
+        ],
+        "sections": [
           {
-            "type": "image",
-            "imageId": "life",
-            "caption": "NEW PORTRAIT · 전설급 생명룡 Lv.1"
+            "title": "봉인을 건드리지 않고 찾은 길",
+            "blocks": [
+              {
+                "type": "image",
+                "imageId": "soul-altar",
+                "caption": "영혼의 제단 · 외곽 정화 회로"
+              },
+              {
+                "type": "text",
+                "text": "06:54. 제단을 둘러싼 돌기둥 아래로 가느다란 빛이 흐르고 있었다. 아르키브가 보내 준 문양 해석을 따라 조련사는 바깥쪽 회로만 천천히 살폈다. 감자가 발을 멈추고 바닥의 작은 홈을 가리켰다."
+              },
+              {
+                "type": "dialogue",
+                "speaker": "감자",
+                "speakerId": "gamja",
+                "text": "여기만 다른 냄새가 나. 안쪽은 건드리지 말고 이쪽을 봐!"
+              },
+              {
+                "type": "text",
+                "text": "정화된 마력이 흘러 나오는 홈과 봉인 회로가 별개라는 사실을 확인했다. 외곽에는 남은 정화 마력을 결정으로 응축하던 장치의 흔적이 있었다."
+              },
+              {
+                "type": "dialogue",
+                "speaker": "아르키브",
+                "speakerId": "archive",
+                "text": "정화 이후 남은 마력을 모을 수 있습니다. 아직 중심부를 움직일 이유는 없습니다. 안전한 공급부터 확보하겠습니다."
+              },
+              {
+                "type": "notice",
+                "title": "조사 결과",
+                "text": "외곽 유입 경로 및 응축부 확인. 중심부 미가동, 봉인 유지. 결정화 방법의 기초 연구 완료(07:06). 실제 채취·제작은 미실행."
+              }
+            ]
           },
           {
+            "title": "나뭇잎을 따라 걷는 작은 용",
+            "blocks": [
+              {
+                "type": "image",
+                "imageId": "life",
+                "caption": "NEW PORTRAIT · 전설급 생명룡 Lv.1"
+              },
+              {
+                "type": "text",
+                "text": "07:04~18. 안식처에 도착하니 생명룡은 자신의 뿔 끝에 내려앉은 나비를 보려고 고개를 한껏 치켜들고 있었다. 고구마가 다가가자 녹색 꼬리가 살랑 움직였다. 작은 용은 조련사의 손등에 코를 대고 눈을 감았다."
+              },
+              {
+                "type": "dialogue",
+                "speaker": "고구마",
+                "speakerId": "goguma",
+                "text": "아빠, 얘는 풀 냄새가 나! 우리 동생은 나무를 좋아하나 봐."
+              },
+              {
+                "type": "dialogue",
+                "speaker": "세레니아",
+                "speakerId": "serenia",
+                "text": "오늘은 아무것도 가르치지 않아도 괜찮아요. 아이들이 먼저 다가오는 걸 기다려 주세요."
+              },
+              {
+                "type": "text",
+                "text": "뇌전룡이 작은 나뭇잎을 쫓아 뛰자 빙결룡이 물가에서 미끄러졌고, 대지룡은 흙 위에 엎드려 다른 아이들을 바라봤다. 감자는 꼬리를 흔들며 놀이에 끼어들었다. 이름은 아직 정하지 않았다."
+              },
+              {
+                "type": "table",
+                "headers": [
+                  "용족",
+                  "성장 및 친밀도"
+                ],
+                "rows": [
+                  [
+                    "화염룡",
+                    "Lv.3 · 141/300 EXP"
+                  ],
+                  [
+                    "빙결룡",
+                    "Lv.3 · 141/300 EXP"
+                  ],
+                  [
+                    "대지룡",
+                    "Lv.3 · 141/300 EXP"
+                  ],
+                  [
+                    "뇌전룡",
+                    "Lv.2 · 116/200 EXP · 친밀도 53"
+                  ],
+                  [
+                    "생명룡",
+                    "Lv.1 · 90/100 EXP · 친밀도 45"
+                  ],
+                  [
+                    "공간룡",
+                    "97% · 07:32 예정"
+                  ],
+                  [
+                    "왕족 용",
+                    "58% · 09:08 예정"
+                  ]
+                ]
+              },
+              {
+                "type": "notice",
+                "title": "성장 판정",
+                "text": "기존 세 마리 및 뇌전룡은 놀이·휴식10분을 제외한 외부24분의 자발적 수련으로 각216EXP. 생명룡은 07:18 이후 10분만 수련해90EXP. 계약 슬롯 미소비. 건강100% 유지."
+              }
+            ]
+          },
+          {
+            "title": "두 자리를 위한 약속",
+            "blocks": [
+              {
+                "type": "dialogue",
+                "speaker": "루미엘",
+                "speakerId": "lumiel",
+                "text": "확장 승인은 등록했습니다. 지금은 치료를 먼저 끝낼 수 있게 추출기에 자금을 사용하고, 그다음에 두 자리를 마련하겠습니다."
+              },
+              {
+                "type": "table",
+                "headers": [
+                  "조건",
+                  "현황"
+                ],
+                "rows": [
+                  [
+                    "최대 슬롯",
+                    "7 → 9 (승인, 아직 6/7)"
+                  ],
+                  [
+                    "필요 골드",
+                    "650G"
+                  ],
+                  [
+                    "필요 재료",
+                    "중급석3개 보호"
+                  ],
+                  [
+                    "의식",
+                    "안전한 장소 ·10분"
+                  ],
+                  [
+                    "실제 시술",
+                    "자금·재료 충족 후 · 미실행"
+                  ]
+                ]
+              },
+              {
+                "type": "notice",
+                "title": "연구 완료",
+                "text": "06:58 석화 해제 기술, 07:06 정화 결정 획득 방법, 07:20 차원 동력 대체 설계, 07:28 주민 성장 체계. 용왕 복구·결정 생산은 후속 검증과 승인 필요."
+              }
+            ]
+          },
+          {
+            "title": "돌아온 사람",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "07:20~28. 조련사가 봉인 앞에 돌아와 제단에서 확인한 내용을 하나씩 설명했다. 모르가스는 한동안 아무 말도 하지 않았다. 검은 안개 사이에서 눈빛이 희미하게 흔들렸다."
+              },
+              {
+                "type": "dialogue",
+                "speaker": "모르가스",
+                "speakerId": "morgas",
+                "text": "…그대는 정말 돌아왔군. 내가 다른 용들과 같은 하늘을 볼 수 있다면, 그날에는 내가 먼저 그 인장을 건네겠네."
+              },
+              {
+                "type": "dialogue",
+                "speaker": "세레니아",
+                "speakerId": "serenia",
+                "text": "아직은 기다려야 해요. 하지만 조금씩 달라지고 있어요. 굶주림이 당신의 전부는 아니니까요."
+              },
+              {
+                "type": "monster",
+                "id": "morgas"
+              },
+              {
+                "type": "notice",
+                "title": "정화 진행",
+                "text": "친밀도84→92, 포식 충동52→48%. 치료 MP40 소비. 봉인 및 인장 유지. 공급0/3000MP, 자동 계약 조건 미충족."
+              }
+            ]
+          },
+          {
+            "title": "마력 추출기, 첫 삽",
+            "blocks": [
+              {
+                "type": "dialogue",
+                "speaker": "헤파이스토스",
+                "speakerId": "hephaestus",
+                "text": "주군, 필요한 금액이 모였습니다. 지금부터 장치를 조립하겠습니다. 30분 뒤 완공을 목표로 하고, 연결 안전성 확인 후 공급하겠습니다."
+              },
+              {
+                "type": "table",
+                "headers": [
+                  "항목",
+                  "정산"
+                ],
+                "rows": [
+                  [
+                    "골드",
+                    "144 +39.2 -180 = 3.2G"
+                  ],
+                  [
+                    "최하급석",
+                    "신규9개 중 유지비1·판매8 → 재고20 유지"
+                  ],
+                  [
+                    "합금",
+                    "15+1-5=11"
+                  ],
+                  [
+                    "중급석",
+                    "11-2=9"
+                  ],
+                  [
+                    "추출기",
+                    "07:28 착공 · 07:58 예정"
+                  ],
+                  [
+                    "마력 공급",
+                    "0/3000MP · 가동 후 최대500MP/h"
+                  ],
+                  [
+                    "시간 성소",
+                    "07:24 유지비 납부 · 다음12:12"
+                  ],
+                  [
+                    "플레이어 EXP",
+                    "358→502 (기본120×1.2)"
+                  ],
+                  [
+                    "고구마 EXP",
+                    "852→895 (30% 공유 반올림)"
+                  ],
+                  [
+                    "세계수 EXP",
+                    "326→397.0667 (자동56.6667+14.4)"
+                  ],
+                  [
+                    "생산 이월",
+                    "마력석 0.11875 · 합금 0.583333333"
+                  ],
+                  [
+                    "마력심장",
+                    "이번 순증368.33MP · 절대 저장량 미확정"
+                  ]
+                ]
+              },
+              {
+                "type": "notice",
+                "title": "GM 세부 판정",
+                "text": "이번 34분의 행동별 시간, 교류/치료 효과, 주민 수련 시간 및 신규 연구의 세부 결과, 추출기 공사 30분은 이번 턴 판정이다. 기존 등급 분포 미확정 생산은 최하급 보수 판정 유지. 재료나 비용 미승인 추가 사용 없음."
+              }
+            ]
+          }
+        ],
+        "closing": [
+          {
             "type": "text",
-            "text": "07:04~18. 안식처에 도착하니 생명룡은 자신의 뿔 끝에 내려앉은 나비를 보려고 고개를 한껏 치켜들고 있었다. 고구마가 다가가자 녹색 꼬리가 살랑 움직였다. 작은 용은 조련사의 손등에 코를 대고 눈을 감았다."
+            "text": "관리자들이 공사를 시작한 사이, 고구마는 조련사 곁에 앉아 잠시 바깥세상 이야기를 꺼냈다. 이제 모든 일에 직접 매달릴 필요는 없었다. 왕국은 조금씩 스스로 돌아가기 시작했고, 아직 만나지 못한 현실의 모험도 기다리고 있었다."
           },
           {
             "type": "dialogue",
             "speaker": "고구마",
             "speakerId": "goguma",
-            "text": "아빠, 얘는 풀 냄새가 나! 우리 동생은 나무를 좋아하나 봐."
+            "text": "아빠, 이제 우리 밖에 나가도 돼? 거기는 무슨 맛있는 게 있어?"
+          }
+        ]
+      },
+      "images": {
+        "goguma": "assets/monsters/goguma.webp",
+        "gamja": "assets/monsters/gamja.webp",
+        "lumiel": "assets/monsters/lumiel.webp",
+        "archive": "assets/monsters/archive.webp",
+        "hephaestus": "assets/monsters/hephaestus.webp",
+        "serenia": "assets/monsters/serenia.webp",
+        "time-sanctuary": {
+          "path": "assets/facilities/time-sanctuary.webp",
+          "name": "시간의 성소 Lv.1"
+        },
+        "worldtree-garden": {
+          "path": "assets/facilities/worldtree-garden.webp",
+          "name": "세계수의 정원석 Lv.1"
+        },
+        "royal-hatchery": {
+          "path": "assets/facilities/royal-hatchery.webp",
+          "name": "고대 용왕실 부화시설 Lv.1"
+        },
+        "crystal-mine": {
+          "path": "assets/facilities/crystal-mine.webp",
+          "name": "고대 마력석 광산"
+        },
+        "royal-smelter": {
+          "path": "assets/facilities/royal-smelter.webp",
+          "name": "고대 왕실 제련소"
+        },
+        "mana-heart": {
+          "path": "assets/facilities/mana-heart.webp",
+          "name": "태초의 마력심장"
+        },
+        "morgas": {
+          "path": "assets/monsters/morgas.webp",
+          "name": "모르가스"
+        },
+        "arcadion": {
+          "path": "assets/monsters/arcadion.webp",
+          "name": "아르카디온"
+        },
+        "flame": {
+          "path": "assets/dragons/flame.webp",
+          "name": "화염룡"
+        },
+        "ice": {
+          "path": "assets/dragons/ice.webp",
+          "name": "빙결룡"
+        },
+        "earth": {
+          "path": "assets/dragons/earth.webp",
+          "name": "대지룡"
+        },
+        "lightning": {
+          "path": "assets/dragons/lightning-ep22.webp",
+          "name": "뇌전룡 Lv.1",
+          "width": 1024,
+          "height": 1024
+        },
+        "space": {
+          "path": "assets/eggs/space.webp",
+          "name": "공간룡의 알"
+        },
+        "royal": {
+          "path": "assets/eggs/royal.webp",
+          "name": "왕족 용의 알"
+        },
+        "worldtree-staff": {
+          "path": "assets/equipment/worldtree-staff-hd.webp",
+          "name": "세계수의 어린 가지",
+          "width": 1024,
+          "height": 1024
+        },
+        "chronos-hourglass": {
+          "path": "assets/equipment/chronos-hourglass-hd.webp",
+          "name": "크로노스의 모래시계",
+          "width": 1024,
+          "height": 1024
+        },
+        "starter-armor": {
+          "path": "assets/equipment/starter-armor-hd.webp",
+          "name": "초보 방호복",
+          "width": 1024,
+          "height": 1024
+        },
+        "central-plaza": {
+          "path": "assets/locations/central-plaza-hd.webp",
+          "name": "중앙광장",
+          "width": 1024,
+          "height": 1024
+        },
+        "royal-palace": {
+          "path": "assets/locations/royal-palace-hd.webp",
+          "name": "왕궁",
+          "width": 1024,
+          "height": 1024
+        },
+        "royal-library": {
+          "path": "assets/locations/royal-library-hd.webp",
+          "name": "왕실 도서관",
+          "width": 1024,
+          "height": 1024
+        },
+        "dragon-graveyard": {
+          "path": "assets/locations/dragon-graveyard-hd.webp",
+          "name": "용족의 묘지",
+          "width": 1024,
+          "height": 1024
+        },
+        "life-sanctuary": {
+          "path": "assets/locations/life-sanctuary-hd.webp",
+          "name": "생명의 안식처",
+          "width": 1024,
+          "height": 1024
+        },
+        "hunter-association": {
+          "path": "assets/locations/hunter-association-hd.webp",
+          "name": "헌터 협회",
+          "width": 1024,
+          "height": 1024
+        },
+        "seoul-street": {
+          "path": "assets/locations/seoul-street-hd.webp",
+          "name": "현실 세계 · 서울 거리",
+          "width": 1024,
+          "height": 1024
+        },
+        "hunter-home": {
+          "path": "assets/locations/hunter-home-hd.webp",
+          "name": "헌터의 주거 공간 (예시)",
+          "width": 1024,
+          "height": 1024
+        },
+        "soul-altar": {
+          "path": "assets/locations/soul-altar-ep23.webp",
+          "name": "영혼의 제단",
+          "width": 1024,
+          "height": 1024
+        },
+        "life": {
+          "path": "assets/dragons/life-ep24-hd.webp",
+          "name": "생명룡 Lv.1",
+          "width": 1024,
+          "height": 1024
+        }
+      },
+      "monsters": [
+        {
+          "id": "goguma",
+          "name": "고구마",
+          "species": "태초의 흑룡",
+          "level": 8,
+          "rarity": "초월급",
+          "rank": "E",
+          "exp": 895,
+          "expMax": 900,
+          "affinity": 100,
+          "loyalty": 100,
+          "role": "동반자",
+          "appearance": "어린 검은 용, 황금빛 눈",
+          "skills": [
+            "흑염 1",
+            "마력 포식 1",
+            "용의 비늘",
+            "용의 위압 1",
+            "흑룡의 영역 1"
+          ],
+          "detail": "Lv.10·충성도100·상급석3·고대 용의 정수1 필요. 현재 HP/MP 미확정."
+        },
+        {
+          "id": "gamja",
+          "name": "감자",
+          "species": "월영의 백여우",
+          "level": 3,
+          "rarity": "전설급",
+          "rank": "F",
+          "exp": 225,
+          "expMax": 300,
+          "affinity": 100,
+          "loyalty": 100,
+          "role": "동반자",
+          "appearance": "다섯 꼬리의 흰 여우",
+          "skills": [
+            "보물 탐지",
+            "행운의 꼬리",
+            "월영 은신",
+            "환영술",
+            "달빛 흡수"
+          ],
+          "detail": "Lv.10·친밀도100·보물 발견 5/10·월광 결정1 필요."
+        },
+        {
+          "id": "lumiel",
+          "name": "루미엘",
+          "species": "고대 기록 정령",
+          "level": 7,
+          "rarity": "영웅급",
+          "rank": "F",
+          "affinity": 100,
+          "loyalty": 100,
+          "role": "운영·경제",
+          "skills": [
+            "고대 지식5",
+            "정령의 축복2",
+            "공간 설계3",
+            "기록 보존5",
+            "왕국 관리1"
+          ],
+          "detail": "생산+20%, 건설비-15%, 수련EXP+20%"
+        },
+        {
+          "id": "archive",
+          "name": "아르키브",
+          "species": "왕실 도서관 올빼미",
+          "level": 28,
+          "rarity": "전설급",
+          "rank": "D",
+          "affinity": 100,
+          "loyalty": 100,
+          "role": "연구",
+          "skills": [
+            "무한서고7",
+            "마법 해석5",
+            "지식 전수5",
+            "마력 감정6",
+            "공간 마법4",
+            "마법서 소환3"
+          ],
+          "detail": "마법 연구+50%, 시설 연구+40%, 병렬 슬롯3"
+        },
+        {
+          "id": "hephaestus",
+          "name": "헤파이스토스",
+          "species": "고대 창조 골렘",
+          "level": 45,
+          "rarity": "전설급",
+          "rank": "C",
+          "affinity": 100,
+          "loyalty": 100,
+          "role": "생산·제작",
+          "skills": [
+            "고대 창조8",
+            "광산 관리7",
+            "골렘 제작5",
+            "마력석 정제6",
+            "자동화 시설 설계5",
+            "아티팩트 복원4"
+          ],
+          "detail": "4.8m. 건설속도+50%, 재료비-10%, 정제+30%, 생산+25%"
+        },
+        {
+          "id": "serenia",
+          "name": "세레니아",
+          "species": "영혼의 은룡",
+          "level": 15,
+          "rarity": "신화급",
+          "rank": "D",
+          "hp": 1584,
+          "hpMax": 1584,
+          "mp": 1860,
+          "mpMax": 1980,
+          "affinity": 100,
+          "loyalty": 100,
+          "role": "치료·부화",
+          "skills": [
+            "영혼 치유3",
+            "저주 정화3",
+            "영혼의 결계2",
+            "생명의 인도2"
+          ],
+          "detail": "저주 해제. 회복+100%, 부화+100%, 어린 몬스터 성장+50%, 부화 성공률+20%p."
+        }
+      ],
+      "candidates": [
+        {
+          "id": "morgas",
+          "name": "모르가스",
+          "species": "영혼 포식자",
+          "level": 55,
+          "rarity": "전설급",
+          "rank": "C급 상위",
+          "hp": 4850,
+          "hpMax": 18500,
+          "mp": 1200,
+          "mpMax": 24000,
+          "affinity": 92,
+          "urge": 48,
+          "role": "정화 치료 중 · 자동 계약 예약",
+          "detail": "신뢰92/100 · 충동48%. 정화 회로 외곽 조사 및 안전한 공급 경로 확인. 추출기 공사 시작. 최초 3000MP 공급 후 충동10% 이하·자발적 동의·빈 슬롯 확인. 인장 미양도.",
+          "skills": [
+            "영혼 포식7",
+            "저주 조작6",
+            "심연 마법6",
+            "영혼 감지5",
+            "마력 변환5",
+            "망령 지배4"
+          ],
+          "evolution": {
+            "name": "영혼의 지배자",
+            "rarity": "신화급",
+            "rank": "B급 예상",
+            "conditions": [
+              "Lv.60 이상",
+              "계약 및 친밀도 100",
+              "포식 충동 0% 및 안정적인 대체 마력 유지",
+              "영혼의 성소 구축 및 영혼 정화 결정 1개"
+            ],
+            "status": "조건 조사 완료 · 진화 미승인",
+            "note": "영혼 정화 결정: 최초 정화를 거친 후 정화 잔류 마력을 외곽 응축 회로에 모아 제작 가능성 확인. 실제 생산 시험 및 소모 조건 미승인."
+          },
+          "memories": [
+            "왕국이 무너진 뒤 혼자 봉인을 지키며 오랜 시간 굶주림을 견뎠다.",
+            "타인의 영혼을 먹지 않고 살아갈 수 있기를 희망한다.",
+            "아무 의무 없이 곁에 앉아 이야기를 들어 주는 시간을 소중하게 여긴다.",
+            "조련사가 봉인을 유지한 채 안전하게 치료할 방법을 찾아 돌아왔다. 굶주림이 사라지면 다른 용들과 햇볕을 보고 싶어 한다."
+          ]
+        },
+        {
+          "id": "arcadion",
+          "name": "아르카디온",
+          "species": "고대 용왕",
+          "level": 85,
+          "rarity": "신화급",
+          "rank": "S",
+          "affinity": 75,
+          "role": "석화 상태 · 계약/임명 예약",
+          "detail": "왕국 소유권, 대체 동력, 석화 해제 및 신체 복구, 빈 계약 슬롯, 최종 자발적 동의 필요. 모르가스 계약 후에는 슬롯 확장 추가 필요."
+        }
+      ],
+      "hatchery": [
+        {
+          "id": "flame",
+          "name": "화염룡",
+          "baseHours": 24,
+          "progress": 100,
+          "eta": "05:56",
+          "hatched": true,
+          "rarity": "영웅급",
+          "health": 100,
+          "level": 3,
+          "exp": 141,
+          "status": "Lv.3 · 기초 수련과 놀이·휴식 병행",
+          "expMax": 300
+        },
+        {
+          "id": "ice",
+          "name": "빙결룡",
+          "baseHours": 24,
+          "progress": 100,
+          "eta": "05:56",
+          "hatched": true,
+          "rarity": "영웅급",
+          "health": 100,
+          "level": 3,
+          "exp": 141,
+          "status": "Lv.3 · 기초 수련과 놀이·휴식 병행",
+          "expMax": 300
+        },
+        {
+          "id": "earth",
+          "name": "대지룡",
+          "baseHours": 24,
+          "progress": 100,
+          "eta": "05:56",
+          "hatched": true,
+          "rarity": "영웅급",
+          "health": 100,
+          "level": 3,
+          "exp": 141,
+          "status": "Lv.3 · 기초 수련과 놀이·휴식 병행",
+          "expMax": 300
+        },
+        {
+          "id": "lightning",
+          "name": "뇌전룡",
+          "baseHours": 36,
+          "progress": 100,
+          "eta": "06:20",
+          "hatched": true,
+          "rarity": "전설급",
+          "health": 100,
+          "level": 2,
+          "rank": "F",
+          "potential": "SS",
+          "exp": 116,
+          "status": "Lv.2 · 신생 휴식 종료 · 놀이 및 기초 수련 · 이름 미정",
+          "affinity": 53,
+          "expMax": 200
+        },
+        {
+          "id": "life",
+          "name": "생명룡",
+          "baseHours": 48,
+          "progress": 100,
+          "eta": "06:44",
+          "hatched": true,
+          "rarity": "전설급",
+          "health": 100,
+          "level": 1,
+          "rank": "F",
+          "potential": "SS",
+          "exp": 90,
+          "expMax": 100,
+          "status": "Lv.1 · 첫 교감 · 자발적 기초 수련 · 이름 미정",
+          "affinity": 45
+        },
+        {
+          "id": "space",
+          "name": "공간룡",
+          "baseHours": 72,
+          "progress": 97,
+          "eta": "07:32",
+          "hatched": false,
+          "rarity": "신화급",
+          "health": 100,
+          "level": null
+        },
+        {
+          "id": "royal",
+          "name": "왕족 용",
+          "baseHours": 120,
+          "progress": 58,
+          "eta": "09:08",
+          "hatched": false,
+          "rarity": "신화 이상",
+          "health": 100,
+          "level": null
+        }
+      ],
+      "player": {
+        "name": "조련사",
+        "level": 16,
+        "hp": 250,
+        "hpMax": 250,
+        "mp": 260,
+        "mpMax": 260,
+        "exp": 502,
+        "expMax": 1450,
+        "gold": 3.2,
+        "cash": 100000,
+        "points": 0,
+        "stats": {
+          "근력": 20,
+          "민첩": 25,
+          "체력": 20,
+          "지능": 30,
+          "친화력": 105,
+          "행운": 35
+        },
+        "luckBonus": 5,
+        "slotsUsed": 6,
+        "slotsMax": 7,
+        "seals": 2,
+        "rank": "F급 등록",
+        "title": "태초의 동반자"
+      },
+      "inventory": {
+        "최하급 마력석": 20,
+        "하급 마력석": 23,
+        "중급 마력석": 9,
+        "상급 마력석": 4,
+        "최상급 마력석": 1,
+        "고대 합금": 11,
+        "골렘 수리 부품": 2,
+        "고대 용의 정수": 1,
+        "시간의 결정": 2,
+        "하급 회복 포션": 3,
+        "중급 회복 포션": 2,
+        "F급 던전 입장권": 3,
+        "잊혀진 용왕국의 열쇠": 1,
+        "지혜의 인장": 1,
+        "대지의 인장": 1,
+        "왕실 상점 이용권": 1,
+        "고대 계약 연구 문서": 1,
+        "부화장 우회 지도": 1,
+        "고대 공간 연결 설계도": 1,
+        "제련소 설계도": 1,
+        "왕실 계승 증서": 1,
+        "고대 용족 육성서": 1
+      },
+      "equipment": [
+        {
+          "name": "세계수의 어린 가지",
+          "level": 3,
+          "exp": 397.0666666667,
+          "expMax": 1500,
+          "detail": "공격+12, 친화력+10, 지능+5, 최대MP+30(이미 반영), 계약×1.25, 회복+40%, 계약몬스터 HP+20%.",
+          "id": "worldtree-staff"
+        },
+        {
+          "name": "크로노스의 모래시계",
+          "detail": "시간의 성소 연결, 5배 가속, 유지비-50%.",
+          "id": "chronos-hourglass"
+        },
+        {
+          "name": "초보 방호복",
+          "detail": "방어+5",
+          "id": "starter-armor"
+        }
+      ],
+      "territory": {
+        "area": 500,
+        "level": 2,
+        "speed": 5,
+        "mineSpeed": 1,
+        "slotsUsed": 3,
+        "slotsMax": 6,
+        "manaDensity": 4.5,
+        "training": 60,
+        "stoneDaily": 362.25,
+        "alloyDaily": 30,
+        "golems": "6/24",
+        "ownership": false,
+        "heart": {
+          "level": 1,
+          "capacity": 100000,
+          "stored": null,
+          "generate": 1000,
+          "maintenance": 350,
+          "netChangeSinceLastTurn": 260
+        },
+        "facilities": [
+          "시간의 성소 Lv.1",
+          "세계수의 정원석 Lv.1",
+          "고대 용왕실 부화시설 Lv.1"
+        ],
+        "nextTimeSanctuaryUpkeep": "2026-12-12 12:12"
+      },
+      "world": {
+        "realm": "tower",
+        "realLocation": null,
+        "registeredRank": "F",
+        "publicIdentity": "F급 몬스터 조련사",
+        "secrecy": "왕국·실제 능력·고위 몬스터 비공개",
+        "contacts": [],
+        "reputation": null,
+        "hunterMissions": [],
+        "dailyLog": [],
+        "lastReturn": null,
+        "notes": "현재 탑 내부. 귀환은 아직 미조사. 관리자들의 승인 업무와 병행하여 현실 복귀 선택 가능."
+      },
+      "facilityCatalog": [
+        {
+          "id": "time-sanctuary",
+          "name": "시간의 성소 Lv.1",
+          "category": "영지 시설",
+          "detail": "시간 5배 · 내부 24시간당 최하급석 1개",
+          "status": "운영 중"
+        },
+        {
+          "id": "worldtree-garden",
+          "name": "세계수의 정원석 Lv.1",
+          "category": "영지 시설",
+          "detail": "세계수 지팡이 외부시간당 100 EXP",
+          "status": "운영 중"
+        },
+        {
+          "id": "royal-hatchery",
+          "name": "고대 용왕실 부화시설 Lv.1",
+          "category": "영지 시설",
+          "detail": "알 12개 수용 · 현재 총 30배 부화 가속",
+          "status": "운영 중"
+        },
+        {
+          "id": "crystal-mine",
+          "name": "고대 마력석 광산",
+          "category": "왕국 시설",
+          "detail": "마력석 362.25개/일 · 시간 가속 미적용",
+          "status": "자동 채굴 중"
+        },
+        {
+          "id": "royal-smelter",
+          "name": "고대 왕실 제련소",
+          "category": "왕국 시설",
+          "detail": "고대 합금 30개/일 · 현재 제련 설비",
+          "status": "자동 제련 중"
+        },
+        {
+          "id": "mana-heart",
+          "name": "태초의 마력심장",
+          "category": "왕국 시설",
+          "detail": "1000 MP/h 생성 · 광산 유지 350 MP/h",
+          "status": "가동 중 · 통합망 미연결"
+        }
+      ]
+    }
+  ],
+  "episodeDetail": {
+    "startTime": "2026.12.12. 07:28",
+    "endTime": "08:38",
+    "results": [
+      {
+        "title": "추출기 완공까지 관리자에게 업무 위임",
+        "status": "완료",
+        "detail": "30분 · 추출기 완공 · 안전 공급 가동"
+      },
+      {
+        "title": "영혼 정화 결정 시험 조건 정밀 조사",
+        "status": "조사 완료",
+        "detail": "잔류 정화 마력600MP·중급석1·20분, 시험 미승인"
+      },
+      {
+        "title": "아르카디온에게 연구 성과 전하기",
+        "status": "전달 완료",
+        "detail": "친밀도+8 · 실제 복구 없음"
+      },
+      {
+        "title": "고구마와 감자의 현실 위장 방법 조사",
+        "status": "방법 확인",
+        "detail": "외형 위장 후보 확인 · 시험 미실행"
+      },
+      {
+        "title": "현실 세계로 복귀할 방법 확인",
+        "status": "귀환 성공",
+        "detail": "08:28 서울 귀환 · 개인 던전 열쇠"
+      },
+      {
+        "title": "현실 복귀 후 헌터 협회 방문",
+        "status": "방문 완료",
+        "detail": "08:38 F급 의뢰 게시판 확인 · 미수락"
+      }
+    ],
+    "sections": [
+      {
+        "title": "별 하나가 태어난 아침",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "관리자들에게 맡겨 둔 일을 재촉하지 않고 잠시 기다렸다. 07:32, 안식처의 부화장에 밤하늘 같은 빛이 흘렀다. 보랏빛 알이 갈라지며 작은 용이 날개를 펼쳤다. 날개에는 별자리처럼 빛나는 무늬가 새겨져 있었다."
+          },
+          {
+            "type": "image",
+            "imageId": "space",
+            "caption": "NEW HATCH · 신화급 공간룡 Lv.1"
           },
           {
             "type": "dialogue",
             "speaker": "세레니아",
             "speakerId": "serenia",
-            "text": "오늘은 아무것도 가르치지 않아도 괜찮아요. 아이들이 먼저 다가오는 걸 기다려 주세요."
+            "text": "이 아이의 마력은 아주 특별하네요. 하지만 오늘은 다른 아이들과 똑같이 푹 자게 해 줄 거예요."
           },
-          {
-            "type": "text",
-            "text": "뇌전룡이 작은 나뭇잎을 쫓아 뛰자 빙결룡이 물가에서 미끄러졌고, 대지룡은 흙 위에 엎드려 다른 아이들을 바라봤다. 감자는 꼬리를 흔들며 놀이에 끼어들었다. 이름은 아직 정하지 않았다."
-          },
-          {
-            "type": "table",
-            "headers": [
-              "용족",
-              "성장 및 친밀도"
-            ],
-            "rows": [
-              [
-                "화염룡",
-                "Lv.3 · 141/300 EXP"
-              ],
-              [
-                "빙결룡",
-                "Lv.3 · 141/300 EXP"
-              ],
-              [
-                "대지룡",
-                "Lv.3 · 141/300 EXP"
-              ],
-              [
-                "뇌전룡",
-                "Lv.2 · 116/200 EXP · 친밀도 53"
-              ],
-              [
-                "생명룡",
-                "Lv.1 · 90/100 EXP · 친밀도 45"
-              ],
-              [
-                "공간룡",
-                "97% · 07:32 예정"
-              ],
-              [
-                "왕족 용",
-                "58% · 09:08 예정"
-              ]
-            ]
-          },
-          {
-            "type": "notice",
-            "title": "성장 판정",
-            "text": "기존 세 마리 및 뇌전룡은 놀이·휴식10분을 제외한 외부24분의 자발적 수련으로 각216EXP. 생명룡은 07:18 이후 10분만 수련해90EXP. 계약 슬롯 미소비. 건강100% 유지."
-          }
-        ]
-      },
-      {
-        "title": "두 자리를 위한 약속",
-        "blocks": [
           {
             "type": "dialogue",
-            "speaker": "루미엘",
-            "speakerId": "lumiel",
-            "text": "확장 승인은 등록했습니다. 지금은 치료를 먼저 끝낼 수 있게 추출기에 자금을 사용하고, 그다음에 두 자리를 마련하겠습니다."
-          },
-          {
-            "type": "table",
-            "headers": [
-              "조건",
-              "현황"
-            ],
-            "rows": [
-              [
-                "최대 슬롯",
-                "7 → 9 (승인, 아직 6/7)"
-              ],
-              [
-                "필요 골드",
-                "650G"
-              ],
-              [
-                "필요 재료",
-                "중급석3개 보호"
-              ],
-              [
-                "의식",
-                "안전한 장소 ·10분"
-              ],
-              [
-                "실제 시술",
-                "자금·재료 충족 후 · 미실행"
-              ]
-            ]
+            "speaker": "고구마",
+            "speakerId": "goguma",
+            "text": "아빠! 쟤 날개 안에 별이 있어! 밤에도 반짝반짝하겠다!"
           },
           {
             "type": "notice",
-            "title": "연구 완료",
-            "text": "06:58 석화 해제 기술, 07:06 정화 결정 획득 방법, 07:20 차원 동력 대체 설계, 07:28 주민 성장 체계. 용왕 복구·결정 생산은 후속 검증과 승인 필요."
+            "title": "여섯 번째 주민",
+            "text": "신화급 F급 · SSS 잠재력 · Lv.1 · 건강100%. 신생 휴식 우선. 정식 계약 없음. 왕족 용은 09:08 예정."
           }
         ]
       },
       {
-        "title": "돌아온 사람",
+        "title": "굶주림에 닿는 첫 마력",
         "blocks": [
           {
+            "type": "image",
+            "imageId": "primordial-extractor",
+            "caption": "07:58 · 태초 마력 추출 장치 완공"
+          },
+          {
+            "type": "dialogue",
+            "speaker": "헤파이스토스",
+            "speakerId": "hephaestus",
+            "text": "주군, 압력과 회로를 확인했습니다. 광산 유지 마력을 침범하지 않고 봉인 바깥 경로를 통해 공급할 수 있습니다."
+          },
+          {
             "type": "text",
-            "text": "07:20~28. 조련사가 봉인 앞에 돌아와 제단에서 확인한 내용을 하나씩 설명했다. 모르가스는 한동안 아무 말도 하지 않았다. 검은 안개 사이에서 눈빛이 희미하게 흔들렸다."
+            "text": "푸른 마력이 독립 회로를 따라 흐르자 모르가스가 천천히 눈을 떴다. 오랫동안 잊었던 포만감의 작은 조각이었다. 세레니아는 봉인의 상태를 확인하며 치료를 이어갔다."
           },
           {
             "type": "dialogue",
             "speaker": "모르가스",
             "speakerId": "morgas",
-            "text": "…그대는 정말 돌아왔군. 내가 다른 용들과 같은 하늘을 볼 수 있다면, 그날에는 내가 먼저 그 인장을 건네겠네."
-          },
-          {
-            "type": "dialogue",
-            "speaker": "세레니아",
-            "speakerId": "serenia",
-            "text": "아직은 기다려야 해요. 하지만 조금씩 달라지고 있어요. 굶주림이 당신의 전부는 아니니까요."
+            "text": "이것이… 다른 생명을 빼앗지 않고 얻는 마력인가. 조금씩 익숙해지고 싶다."
           },
           {
             "type": "monster",
             "id": "morgas"
           },
           {
-            "type": "notice",
-            "title": "정화 진행",
-            "text": "친밀도84→92, 포식 충동52→48%. 치료 MP40 소비. 봉인 및 인장 유지. 공급0/3000MP, 자동 계약 조건 미충족."
-          }
-        ]
-      },
-      {
-        "title": "마력 추출기, 첫 삽",
-        "blocks": [
-          {
-            "type": "dialogue",
-            "speaker": "헤파이스토스",
-            "speakerId": "hephaestus",
-            "text": "주군, 필요한 금액이 모였습니다. 지금부터 장치를 조립하겠습니다. 30분 뒤 완공을 목표로 하고, 연결 안전성 확인 후 공급하겠습니다."
-          },
-          {
             "type": "table",
             "headers": [
-              "항목",
-              "정산"
+              "정화 공급",
+              "현황"
             ],
             "rows": [
               [
-                "골드",
-                "144 +39.2 -180 = 3.2G"
+                "최초 정화",
+                "333.33/3000 MP (08:38 기준)"
               ],
               [
-                "최하급석",
-                "신규9개 중 유지비1·판매8 → 재고20 유지"
+                "공급 속도",
+                "500 MP/h"
               ],
               [
-                "합금",
-                "15+1-5=11"
+                "최초 정화 완료 예상",
+                "13:58 · 정상 공급 지속 시"
               ],
               [
-                "중급석",
-                "11-2=9"
+                "후속 유지",
+                "120 MP/h"
               ],
               [
-                "추출기",
-                "07:28 착공 · 07:58 예정"
+                "포식 충동",
+                "48% → 40% (치료 및 초기 공급)"
               ],
               [
-                "마력 공급",
-                "0/3000MP · 가동 후 최대500MP/h"
-              ],
-              [
-                "시간 성소",
-                "07:24 유지비 납부 · 다음12:12"
-              ],
-              [
-                "플레이어 EXP",
-                "358→502 (기본120×1.2)"
-              ],
-              [
-                "고구마 EXP",
-                "852→895 (30% 공유 반올림)"
-              ],
-              [
-                "세계수 EXP",
-                "326→397.0667 (자동56.6667+14.4)"
-              ],
-              [
-                "생산 이월",
-                "마력석 0.11875 · 합금 0.583333333"
-              ],
-              [
-                "마력심장",
-                "이번 순증368.33MP · 절대 저장량 미확정"
+                "인장·계약",
+                "아직 조건 미충족"
               ]
             ]
           },
           {
             "type": "notice",
-            "title": "GM 세부 판정",
-            "text": "이번 34분의 행동별 시간, 교류/치료 효과, 주민 수련 시간 및 신규 연구의 세부 결과, 추출기 공사 30분은 이번 턴 판정이다. 기존 등급 분포 미확정 생산은 최하급 보수 판정 유지. 재료나 비용 미승인 추가 사용 없음."
+            "title": "비용 중복 없음",
+            "text": "추출기 180G·합금5·중급석2는 EP.24에서 이미 지급. 완공 후 별도 비용 지출 없음. 중심부 미가동 및 봉인 유지."
+          }
+        ]
+      },
+      {
+        "title": "정화 결정과 용왕의 약속",
+        "blocks": [
+          {
+            "type": "image",
+            "imageId": "soul-altar",
+            "caption": "영혼의 제단 외곽 응축 회로"
+          },
+          {
+            "type": "dialogue",
+            "speaker": "아르키브",
+            "speakerId": "archive",
+            "text": "최초 정화 과정에서 남은 빛을 응축할 방법을 계산했습니다. 충분히 안정된 잔류 마력을 모아야 합니다. 시험은 허락받기 전까지 하지 않겠습니다."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "시험 조건",
+              "필요량"
+            ],
+            "rows": [
+              [
+                "잔류 정화 마력",
+                "600MP · 실제 회수량 확인 필요"
+              ],
+              [
+                "중급 마력석",
+                "1개"
+              ],
+              [
+                "응축 시간",
+                "20분"
+              ],
+              [
+                "선행 조건",
+                "최초 정화 완료·세레니아 안전 검증·별도 승인"
+              ],
+              [
+                "현재",
+                "조사만 완료 · 제작 및 소비 없음"
+              ]
+            ]
+          },
+          {
+            "type": "image",
+            "imageId": "arcadion",
+            "caption": "석화된 용왕 아르카디온"
+          },
+          {
+            "type": "text",
+            "text": "08:06~08:14, 용왕에게 왕국을 지킬 새로운 동력 경로를 설명했다. 거대한 석상의 눈 아래 아주 희미한 빛이 맺혔다."
+          },
+          {
+            "type": "dialogue",
+            "speaker": "아르카디온",
+            "speakerId": "arcadion",
+            "text": "계승자여, 나를 깨우기 위해 왕국을 위험에 빠뜨리지는 말아 다오. 그대의 계획이라면… 기다릴 가치가 있겠군."
+          },
+          {
+            "type": "notice",
+            "title": "신뢰 상승",
+            "text": "친밀도75→83. 동력 분리, 신체 복구 및 계약은 소유권과 실제 안전 조건 충족 이후."
+          }
+        ]
+      },
+      {
+        "title": "아빠, 바깥세상은 어때?",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "08:14~08:20. 현실에서 고위 몬스터의 정체를 숨길 방법을 알아보았다. 고구마는 작은 도마뱀처럼 보일 수 있는 마력 억제를, 감자는 환영으로 다섯 꼬리를 감출 수 있는 방법을 검토했다."
+          },
+          {
+            "type": "dialogue",
+            "speaker": "감자",
+            "speakerId": "gamja",
+            "text": "꼬리를 하나처럼 보이게 하는 건 가능할 것 같아. 그래도 처음부터 사람 많은 곳은 조심하자."
+          },
+          {
+            "type": "dialogue",
+            "speaker": "고구마",
+            "speakerId": "goguma",
+            "text": "아빠, 나도 가고 싶어! 근데 오늘은 동생들 보고 있을게. 맛있는 거 구경하면 꼭 알려 줘!"
+          },
+          {
+            "type": "notice",
+            "title": "동행 보류",
+            "text": "위장법 조사만 완료. 실제 변환 및 외부 탐지 시험은 미실행. 두 동료는 자발적으로 안식처 대기, 원격 교감 유지."
+          },
+          {
+            "type": "text",
+            "text": "08:20~08:28. 중앙광장의 귀환 문양에 개인 던전 열쇠를 공명시켰다. 왕국의 마력과는 다른 차원의 문이 조용히 열렸다. 차원 관문 공사를 기다리지 않아도 개인 던전의 출입은 가능했다."
+          },
+          {
+            "type": "image",
+            "imageId": "seoul-street",
+            "caption": "현실 세계 · 서울"
+          },
+          {
+            "type": "text",
+            "text": "눈앞에 익숙한 거리와 신호등이 나타났다. 공기에서는 커피와 빵 냄새가 났고 출근길 사람들이 무심히 지나갔다. 오랜 시간 마법과 폐허 사이를 걷다가 다시 돌아온 평범한 아침이었다."
+          },
+          {
+            "type": "notice",
+            "title": "현실 복귀 성공",
+            "text": "08:28 · 귀환 및 재입장 경로 확인 · 골드/현금 소비 없음. 실제 능력과 왕국 비공개."
+          }
+        ]
+      },
+      {
+        "title": "F급 헌터의 새로운 하루",
+        "blocks": [
+          {
+            "type": "image",
+            "imageId": "hunter-association",
+            "caption": "서울 헌터 협회"
+          },
+          {
+            "type": "text",
+            "text": "08:38. 협회 로비의 전광판에는 신규 헌터용 의뢰가 돌아가고 있었다. 안내 직원은 등록 상태를 확인한 뒤 일반 F급 의뢰 목록을 가리켰다."
+          },
+          {
+            "type": "dialogue",
+            "speaker": "협회 안내 직원",
+            "speakerId": null,
+            "text": "처음에는 무리하지 마세요. 파티 정찰이나 조사 보조부터 시작하시면 좋습니다. 식사하시고 천천히 돌아오셔도 괜찮아요."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "게시 의뢰",
+              "상태"
+            ],
+            "rows": [
+              [
+                "F급 게이트 외곽 정찰",
+                "게시 · 미수락 · 초보 헌터 파티의 외곽 조사. 보상·시간·위험 조건 접수 시 확인."
+              ],
+              [
+                "마력 잔류물 조사 보조",
+                "게시 · 미수락 · 협회 조사팀 보조 의뢰. 공개 F급 신분으로 지원 가능."
+              ],
+              [
+                "신규 헌터 합동 훈련",
+                "게시 · 미수락 · 동료를 만나고 기본 협동 전술 연습 가능. 참가 조건 확인 필요."
+              ]
+            ]
+          },
+          {
+            "type": "notice",
+            "title": "공개 신분 유지",
+            "text": "F급 조련사. 등급 재평가 신청·의뢰 수락·현금 지출 없음. 현실에서의 새로운 만남과 일상은 이후 선택으로 진행."
+          }
+        ]
+      },
+      {
+        "title": "왕국에서 온 짧은 소식",
+        "blocks": [
+          {
+            "type": "dialogue",
+            "speaker": "루미엘",
+            "speakerId": "lumiel",
+            "text": "주인님, 안심하고 다녀오세요. 승인하신 치료와 생산은 저희가 맡겠습니다. 돌아오실 때쯤 또 좋은 소식을 전할 수 있기를 바랍니다."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "항목",
+              "변화"
+            ],
+            "rows": [
+              [
+                "경과 시간",
+                "70분 (07:28~08:38)"
+              ],
+              [
+                "골드",
+                "3.2 + 83.3 = 86.5G"
+              ],
+              [
+                "합금",
+                "11→13"
+              ],
+              [
+                "플레이어 EXP",
+                "502→718 (기본180×1.2)"
+              ],
+              [
+                "고구마",
+                "Lv.8 895/900 → Lv.9 60/1000 (공유65EXP)"
+              ],
+              [
+                "세계수 EXP",
+                "397.0667→535.3333 (자동116.6667+획득21.6)"
+              ],
+              [
+                "마력심장 순증",
+                "425MP (650×70/60−333.3333) · 절대량 미확정"
+              ],
+              [
+                "슬롯 확장",
+                "650G·중급석3 보호 · 대기"
+              ],
+              [
+                "연구 완료",
+                "07:36 용족 전용 영지 확장 설계 · 07:50 세계수 육성술2"
+              ],
+              [
+                "주민 수련",
+                "기존5마리 각360EXP (외부40분×9), 휴식30분. 공간룡 신생 휴식."
+              ]
+            ]
+          },
+          {
+            "type": "notice",
+            "title": "GM 판정 및 제한",
+            "text": "행동별 시간, 대화·초기 정화 효과, 신규 시험 조건, 귀환 방법 및 협회 게시 의뢰는 이번 턴의 신규 세계관 판정. 미확정 생산 등급은 기존 보수적 최하급 분류 유지. 승인되지 않은 제작·소비·계약·이동은 시행하지 않음."
           }
         ]
       }
@@ -3394,13 +4392,13 @@
     "closing": [
       {
         "type": "text",
-        "text": "관리자들이 공사를 시작한 사이, 고구마는 조련사 곁에 앉아 잠시 바깥세상 이야기를 꺼냈다. 이제 모든 일에 직접 매달릴 필요는 없었다. 왕국은 조금씩 스스로 돌아가기 시작했고, 아직 만나지 못한 현실의 모험도 기다리고 있었다."
+        "text": "협회 밖에서 갓 구운 빵 냄새가 다시 풍겨 왔다. 왕국의 일은 관리자들이 맡고 있었다. 이제 조련사는 스스로 어떤 하루를 보내고 싶은지 선택할 수 있었다."
       },
       {
         "type": "dialogue",
         "speaker": "고구마",
         "speakerId": "goguma",
-        "text": "아빠, 이제 우리 밖에 나가도 돼? 거기는 무슨 맛있는 게 있어?"
+        "text": "아빠! 밖에는 뭐가 있어? 나중에 같이 가자!"
       }
     ]
   },
@@ -3444,22 +4442,63 @@
       "id": "mana-heart",
       "name": "태초의 마력심장",
       "category": "왕국 시설",
-      "detail": "1000 MP/h 생성 · 광산 유지 350 MP/h",
+      "detail": "1000 MP/h 생성 · 광산350 MP/h 유지 · 최초 정화500 MP/h 공급",
       "status": "가동 중 · 통합망 미연결"
+    },
+    {
+      "id": "primordial-extractor",
+      "name": "태초 마력 추출 장치",
+      "category": "왕국 시설",
+      "detail": "최대500MP/h · 07:58 완공 · 봉인과 독립된 정화 공급 경로",
+      "status": "가동 중 · 최초 정화333.33/3000MP"
     }
   ],
   "world": {
-    "realm": "tower",
-    "realLocation": null,
+    "realm": "real",
+    "realLocation": "서울 헌터 협회",
     "registeredRank": "F",
     "publicIdentity": "F급 몬스터 조련사",
     "secrecy": "왕국·실제 능력·고위 몬스터 비공개",
     "contacts": [],
     "reputation": null,
-    "hunterMissions": [],
-    "dailyLog": [],
-    "lastReturn": null,
-    "notes": "현재 탑 내부. 귀환은 아직 미조사. 관리자들의 승인 업무와 병행하여 현실 복귀 선택 가능."
+    "hunterMissions": [
+      {
+        "id": "f-mission-01",
+        "name": "F급 게이트 외곽 정찰",
+        "status": "게시 · 미수락",
+        "detail": "초보 헌터 파티의 외곽 조사. 보상·시간·위험 조건 접수 시 확인."
+      },
+      {
+        "id": "f-mission-02",
+        "name": "마력 잔류물 조사 보조",
+        "status": "게시 · 미수락",
+        "detail": "협회 조사팀 보조 의뢰. 공개 F급 신분으로 지원 가능."
+      },
+      {
+        "id": "f-mission-03",
+        "name": "신규 헌터 합동 훈련",
+        "status": "게시 · 미수락",
+        "detail": "동료를 만나고 기본 협동 전술 연습 가능. 참가 조건 확인 필요."
+      }
+    ],
+    "dailyLog": [
+      "08:28 개인 던전에서 서울로 안전 귀환. 능력 및 왕국 비공개 유지.",
+      "08:38 헌터 협회 안내 데스크 방문 및 F급 의뢰 게시판 확인. 등급 재평가 및 의뢰 수락 없음."
+    ],
+    "lastReturn": "2026-12-12 08:28",
+    "notes": "현실 복귀 경로 확인 완료. 왕국 운영은 승인 범위 내 원격 자동화 유지. 실제 거주지·신규 친분 미확정.",
+    "returnRoute": {
+      "confirmed": true,
+      "key": "잊혀진 용왕국의 열쇠",
+      "method": "중앙광장 안전 귀환 문양에서 열쇠를 공명시켜 개인 던전 입구로 귀환. 현실에서 안전한 장소에서 재입장 가능. 차원 관문과 별개.",
+      "cost": 0
+    },
+    "disguise": {
+      "status": "방법 확인 · 실제 적용 미승인",
+      "goguma": "태초 마력 억제와 흑룡의 영역 조절을 통해 작은 검은 도마뱀으로 보이게 하는 위장 후보. 안전 시험 및 동의 필요.",
+      "gamja": "월영 은신·환영술을 통한 평범한 흰 여우 외형 후보. 꼬리 은폐 및 탐지 검증 필요.",
+      "location": "두 동료는 동의하에 안식처에서 대기. 원격 교감 유지."
+    }
   },
   "regionCatalog": [
     {
@@ -3517,17 +4556,21 @@
       "status": "방문 및 외부 조사 완료 · 봉인 유지"
     }
   ],
-  "lastActionId": "SAVE021-EP24",
+  "lastActionId": "SAVE021-EP25",
   "automationState": {
     "morgas": {
       "treatment": true,
       "supplyApproved": true,
-      "supplyActive": false,
+      "supplyActive": true,
       "initialRequired": 3000,
-      "initialDelivered": 0,
+      "initialDelivered": 333.3333333333,
       "maintenancePerHour": 120,
       "contractApproved": true,
-      "managerApproved": true
+      "managerApproved": true,
+      "initialStarted": "2026-12-12 07:58",
+      "currentRatePerHour": 500,
+      "phase": "최초 정화 진행",
+      "initialEstimatedCompletion": "2026-12-12 13:58"
     },
     "arcadion": {
       "contractApproved": true,
@@ -3547,7 +4590,7 @@
       "approved": true,
       "priority": 1,
       "researched": true,
-      "built": false,
+      "built": true,
       "constructionStarted": "2026-12-12 07:28",
       "constructionDue": "2026-12-12 07:58",
       "paid": {
@@ -3555,7 +4598,10 @@
         "고대 합금": 5,
         "중급 마력석": 2
       },
-      "supplyPathVerified": true
+      "supplyPathVerified": true,
+      "completedAt": "2026-12-12 07:58",
+      "safetyVerified": true,
+      "maxSupplyPerHour": 500
     },
     "slotExpansion": {
       "approved": true,
@@ -3566,7 +4612,7 @@
         "중급 마력석": 3
       },
       "ritualMinutes": 10,
-      "status": "추출기 및 기존 보호 자원 우선 · 자금·재료 대기"
+      "status": "추출기 완공 · 자금 및 기존 보호 자원 우선 · 대기"
     }
   },
   "reservations": {
@@ -3583,23 +4629,24 @@
     }
   },
   "productionCarry": {
-    "unclassifiedStone": 0.11875,
-    "alloy": 0.583333333,
-    "notes": "34분간 신규 완제품 마력석9개(기존 보수적 최하급 분류) 중 시간 성소 유지비1개, 잉여8개 판매39.2G. 합금1개 완제품 생산. 분수량 이월."
+    "unclassifiedStone": 0.728125,
+    "alloy": 0.041666666333333,
+    "notes": "70분간 17.609375개 마력석+이월0.11875=17.728125. 완제품17개를 최하급으로 판매(83.3G). 합금1.458333333+이월0.583333333=2.041666666, 2개 재고 반영."
   },
   "artworkPending": [],
   "altarInvestigation": {
     "access": "왕실 특별 접근",
-    "status": "외곽 정화 및 응축 회로 조사 완료",
+    "status": "외곽 응축 시험 조건 조사 완료",
     "seal": "유지 · 강제 해제 없음",
     "findings": [
       "제단은 영혼 안정 및 정화에 사용된 왕실 의식 장소",
       "제단 외곽의 정화 회로와 봉인 회로는 분리되어 있어 외부에서 비파괴 조사 가능",
       "고대 기록에 '정화하고 남은 빛을 결정으로 응축'이라는 문구 확인. 실제 결정 제작 조건은 연구 중",
       "정화 회로 외곽에 안전한 유입구와 잔류 마력 응축부 확인. 봉인 회로와 독립 연결 가능.",
-      "중심부 가동 없이 외곽 경로를 활용할 수 있는 설계 확인. 실제 공급 전 헤파이스토스의 안전 검증 필요."
+      "중심부 가동 없이 외곽 경로를 활용할 수 있는 설계 확인. 실제 공급 전 헤파이스토스의 안전 검증 필요.",
+      "최초 정화가 끝난 뒤 안전한 잔류 마력600MP와 중급석1개를 외곽 응축부에서 20분간 시험 응축 가능. 실제 잔류량·품질은 검증 필요."
     ],
-    "next": "추출기 완공 및 안전 연결 확인 후 승인된 마력 공급 시작. 결정 제작 시험 별도 승인.",
+    "next": "최초 정화 완료 및 안전 검증 후 별도 시험 승인. 중심부 미가동.",
     "danger": "중심부 미가동·봉인 유지. 강제 해제 없음."
   }
 }
